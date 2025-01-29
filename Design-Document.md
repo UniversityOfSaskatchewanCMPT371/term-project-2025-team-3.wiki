@@ -26,9 +26,9 @@ People with young children living in Saskatchewan.
   
 3. Ease of Use: Make the user interface easy to use for parents.
 
-## 5. Team Overview
-## 6. Requirements
-### 6.1 Functional Requirements  
+## 4. Team Overview
+## 5. Requirements
+### 5.1 Functional Requirements  
 1. Display clinic info:  
 - Users can view a map of clinics  
 - Provide contact details about the clinic  
@@ -46,7 +46,7 @@ People with young children living in Saskatchewan.
 - Secure storage of immunization records
 
 
-### 6.2 Non-Functional Requirements
+### 5.2 Non-Functional Requirements
 1. Usability:  
 - Clean straightforward design
 
@@ -61,14 +61,14 @@ People with young children living in Saskatchewan.
 - App should be able to handle a large amount of users
 
 
-## 7. System Architecture
+## 6. System Architecture
 1. React Native (Expo): The framework for cross-platform mobile development. It will handle UI components, navigation, and user input.
 
 2. Backend (Node.js or Express): For fetching clinic data and managing other features as they are introduced.
 
 3. MongoDB: Stores clinic information, and potentially user data.
 
-## 10. Testing Strategy
+## 7. Testing Strategy
 Code Testing:  
 
 - Unit Tests: Useing Jest
@@ -85,7 +85,7 @@ Documentation Generation:
 - Use Storybook for documentation
 
 
-## 11. Timeline and Milestones
+## 8. Timeline and Milestones
 
 Deliverable 1: Due Feb 2 
 Working minimal version of system with initial requirements, test
@@ -110,6 +110,15 @@ Fully working version of system incorporating added features.
 Deliverable 5: Due Apr 4  
 Fully working version of system incorporating all features to be
 implemented this semester.
-  
+
+
+## 9. Git Workflow and Branch Naming Conventions
+- We follow the Gitflow workflow
+- Branch Naming Conventions:
+ - feature/feat_name for features.
+
+ - release/0.X for releases.
+
+ - hotfix/0.X.X for hotfixes.
 
 
