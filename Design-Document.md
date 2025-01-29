@@ -115,10 +115,8 @@ implemented this semester.
 ## 9. Git Workflow and Branch Naming Conventions
 - We follow the Gitflow workflow
 - Branch Naming Conventions:
- - feature/feat_name for features.
-
- - release/0.X for releases.
-
- - hotfix/0.X.X for hotfixes.
+    - feature/feat_name for features.
+    - release/0.X for releases.
+    - hotfix/0.X.X for hotfixes.
 
 
