@@ -3,36 +3,33 @@
 ## Code Review - YYYY-MM-DD
 **Team 3 - CMPT 371**
 
-### Code Author:  
+Code Author:  
+
+Code Reviewer:  
+
+Date:  
+
+File:  
+
+Lines of Code:  
 
 
-### Code Reviewer:  
+Checklist  
 
-
-### Date:  
-
-
-### File:  
-
-### Lines of Code:  
-
-
-## Checklist  
-
-### ✅ Increased Readability  
+✅ Increased Readability  
 - **Comments:**  
 
-### ✅ Reduced Complexity  
+✅ Reduced Complexity  
 - **Comments:**  
 
-### ✅ Properly Named Variables  
+✅ Properly Named Variables  
 - **Comments:**  
 
-### ✅ Testable  
+✅ Testable  
 - **Comments:**  
 
-### ✅ Proper Code Documentation  
+✅ Proper Code Documentation  
 - **Comments:**  
 
-### ✅ Following Style Guidelines  
+✅ Following Style Guidelines  
 - **Comments:**  
