@@ -22,9 +22,9 @@
 
 ### Code Review Checklist
 
-✅ Increased Readability  
-✅ Reduced Complexity  
-✅ Properly Named Variables  
-✅ Testable Code  
-✅ Proper Code Documentation  
-✅ Follows Style Guidelines  
+- [ ] Increased Readability  
+- [ ] Reduced Complexity  
+- [ ] Properly Named Variables  
+- [ ] Testable Code  
+- [ ] Proper Code Documentation  
+- [ ] Follows Style Guidelines  
