@@ -15,7 +15,7 @@ Lines of Code:
 
 Checklist  
 
-- [ ] Increased Readability  
+[ ] Increased Readability  
 - **Comments:**  
 
 ✅ Reduced Complexity  
