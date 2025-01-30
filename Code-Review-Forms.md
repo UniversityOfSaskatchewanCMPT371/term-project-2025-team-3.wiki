@@ -4,19 +4,18 @@
 **Team 3 - CMPT 371**
 
 ### Code Author:  
-[Author Name]
+
 
 ### Code Reviewer:  
-[Reviewer Name]
+
 
 ### Date:  
-[YYYY-MM-DD]
+
 
 ### File:  
-[File Name]
 
 ### Lines of Code:  
-[Number of LoC]
+
 
 ## Checklist  
 
