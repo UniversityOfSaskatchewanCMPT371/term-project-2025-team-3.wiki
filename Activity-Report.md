@@ -1,7 +1,7 @@
 # Deliverable 1
 
 Risk Manager: Alex Friesen
-- 
+   - 
 Developer/Tester: Marziyeh Hassani Sangani
 - 
 Developer Lead: Conner Hnatiuk
