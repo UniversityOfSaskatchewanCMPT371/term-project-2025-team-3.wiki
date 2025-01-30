@@ -1,6 +1,4 @@
-# Code Review Guidelines
-
-## Team 3 - CMPT 371
+# Code Review Guidelines Team 3 - CMPT 371
 
 ### Developer Guidelines
 
