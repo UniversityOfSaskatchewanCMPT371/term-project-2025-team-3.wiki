@@ -1,4 +1,3 @@
-# Code Review Form
 
 ## Code Review - YYYY-MM-DD
 **Team 3 - CMPT 371**
