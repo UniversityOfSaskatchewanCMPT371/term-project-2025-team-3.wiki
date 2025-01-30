@@ -1,11 +1,15 @@
-## Activity Report
-
 # Deliverable 1
 
-Alex Friesen
-Marziyeh Hassani Sangani
-Conner Hnatiuk
-Trushank Lakdawala
-Colin Retzlaff
-Nan Shan
-Udhav Walia
+Risk Manager: Alex Friesen
+
+Developer/Tester: Marziyeh Hassani Sangani
+
+Developer Lead: Conner Hnatiuk
+
+Project Manager: Trushank Lakdawala
+
+Build Master: Colin Retzlaff
+
+Developer/Tester: Nan Shan
+
+Test Lead: Udhav Walia
