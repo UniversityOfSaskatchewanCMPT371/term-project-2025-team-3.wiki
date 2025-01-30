@@ -1,20 +1,20 @@
 ## Project Manager
-- Trushank Lakdawala
+ Trushank Lakdawala
 
 ## Developer Lead
-- Conner Hnatiuk
+ Conner Hnatiuk
 
 ## Test Lead 
-- Udhav Walia
+ Udhav Walia
 
 ## Build Master
-- Colin Retzlaff
+ Colin Retzlaff
 
 ## Risk Manager
-- Alex Friesen
+ Alex Friesen
 
 ## Developer/Tester
-- Marziyeh Hassani Sangani
+ Marziyeh Hassani Sangani
 
 ## Developer/Tester 
-- Nan Shan 
+ Nan Shan 
