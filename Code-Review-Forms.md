@@ -18,17 +18,17 @@ Checklist
 - [ ] Increased Readability  
 - **Comments:**  
 
-✅ Reduced Complexity  
+- [ ] Reduced Complexity  
 - **Comments:**  
 
-✅ Properly Named Variables  
+- [ ] Properly Named Variables  
 - **Comments:**  
 
-✅ Testable  
+- [ ] Testable  
 - **Comments:**  
 
-✅ Proper Code Documentation  
+- [ ] Proper Code Documentation  
 - **Comments:**  
 
-✅ Following Style Guidelines  
+- [ ] Following Style Guidelines  
 - **Comments:**  
