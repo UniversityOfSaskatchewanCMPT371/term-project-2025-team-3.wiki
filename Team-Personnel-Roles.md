@@ -1,5 +1,5 @@
 ## Project Manager
-### Trushank Lakdawala
+Trushank Lakdawala
 
 ## Developer Lead
 ### Conner Hnatiuk
