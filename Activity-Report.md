@@ -6,7 +6,8 @@ Risk Manager: Alex Friesen
 - went faster than expected because I have spent a lot of time thinking about risks and 
 discussing them in the group
 
-2.
+2. Reviewed [Feature] Homepage and buttons 30min
+
 
 
 
