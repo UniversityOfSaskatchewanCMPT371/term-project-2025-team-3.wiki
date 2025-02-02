@@ -25,11 +25,12 @@ Developer/Tester: Marziyeh Hassani Sangani
 Developer Lead: Conner Hnatiuk
  
 Project Manager: Trushank Lakdawala
-1. Wrote Docuements on the Github Wiki 
+1. Wrote Docuements on the Github Wiki Est Time: 1 hour Actual Time: 2 Hours 
    - Team Roles 
-   
-
-
+   - Code Review Form
+   - Code Review Guidelines
+2. Organized Jira and assigned tasks
+3. Communicated with Stakeholder to set up meetings
 
 Build Master: Colin Retzlaff
  
