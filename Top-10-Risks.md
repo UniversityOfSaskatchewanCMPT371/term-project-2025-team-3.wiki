@@ -37,9 +37,11 @@ implemented in each part of the app.
 Mitigation Plan:  
 Creating a thorough plan on how to implement this will reduce the risk significantly.
   
-5. ???:  
+5. Building on Expo Emulators:
+Building on expo has been quite the challenge. Some of our computers are too slow or sometimes the application crashes and doesn't even start. We are having quite the trouble having an emulator running for an android phone. With some users being able too along with a limited amount of builds with the free trial it becomes very difficult to build many stages of our program
   
-Mitigation Plan:  
+Mitigation Plan:
+Possibly moving onto building on git or another system or we just start to use the web compiler where it shows our program on a website instead of a phone emulator.
   
 6. Lack of testing experience:  
 Formal testing methods are new to me and most people in our group. Learning how to follow all of the practices involved in
