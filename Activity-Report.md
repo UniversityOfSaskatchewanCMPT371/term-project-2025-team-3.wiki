@@ -42,6 +42,9 @@ Project Manager: Trushank Lakdawala
 3. Communicated with Stakeholder to set up meetings
 
 Build Master: Colin Retzlaff
+1. Setting up Github actions to build project Est time: 2h. Actual time: 4h. (in progress)
+2. Organized and moderated code review meeting.
+3. Managed and approved feature pull requests into develop branch.
  
 Developer/Tester: Nan Shan
 1. implementing vaccine feature: Est time 1h, Actual time: 1
