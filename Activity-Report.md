@@ -23,6 +23,15 @@ discussing them in the group
 Developer/Tester: Marziyeh Hassani Sangani
  
 Developer Lead: Conner Hnatiuk
+1. Setup the multilevel logging Est Time: 1 hour Actual Time: 1 hour
+   - Setup [Winston](https://github.com/winstonjs/winston) but then realized it does not work with expo/react-native
+   - Setup [react-native-logs](https://github.com/mowispace/react-native-logs) instead
+2. Created and styled homepage and buttons Est Time: 2 hours Actual Time: 3 hours
+   - Created square and rectangular buttons
+   - Tried to create navigation test with jest but ran into roadblocks
+3. Created a design for the homepage in Figma Est Time: 2 houts Actual Time: 3 hours
+4. Created a spike prototype for getting json from a server Est Time: 1 hour Actual Time: 1 hour
+5. Code review with the team Est Time: 1.5 hours Actual Time: 1.5 hours
  
 Project Manager: Trushank Lakdawala
 1. Wrote Docuements on the Github Wiki Est Time: 1 hour Actual Time: 2 Hours 
