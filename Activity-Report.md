@@ -6,7 +6,15 @@ Risk Manager: Alex Friesen
 - went faster than expected because I have spent a lot of time thinking about risks and 
 discussing them in the group
 
-2. Reviewed [Feature] Homepage and buttons 30min
+2. Reviewed [Feature] Homepage and buttons: 30min
+
+3. Wrote and tested spike/maps-prototype: Est time 4h, Actual time: 12h
+- cross platform configuration is hell
+- all the tests fail but the app works perfectly as intended
+
+4. Wrote initial version of design document Est time: 45min, Actual time: 45min
+
+5. Pair programming with Marzi: Time: 2h30m
 
 
 
