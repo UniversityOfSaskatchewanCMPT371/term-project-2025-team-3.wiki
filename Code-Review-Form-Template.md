@@ -12,25 +12,25 @@ Other Participants: Nan, Alex, Collin, Trushank
 
 File(s): index.tsx
 
-Lines of Code: 0-300
+Lines of Code: 0-90
 
 
 **Checklist **
 
-- [ ] SOLID Design Principles
+- [x] SOLID Design Principles
 - **Comments:**  
 
 - [x] Clearly Named Variables  
 - **Comments:**  
 
-- [ ] Testable
+- [x] Testable
 - **Comments:**  
 
-- [ ] Proper Code Documentation
+- [x] Proper Code Documentation
 - **Comments:**  
 
-- [ ] Increased Readability  
+- [x] Increased Readability  
 - **Comments:**  
 
-- [ ] Following Style Guidelines  
+- [x] Following Style Guidelines  
 - **Comments:**  
