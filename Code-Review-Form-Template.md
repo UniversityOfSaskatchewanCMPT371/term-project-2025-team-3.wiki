@@ -1,18 +1,18 @@
 
-# Code Review - YYYY-MM-DD #
+# Code Review - Febuary 2nd 2025 #
 **Team 3 - CMPT 371**
 
-Meeting Moderator:
+Meeting Moderator: Collin 
 
-Code Author:
+Code Author: Conner
 
-Code Reviewers:
+Code Reviewers: Trushank 
 
-Other Participants:
+Other Participants: Nan, Alex, Collin, Trushank 
 
-File(s):
+File(s): index.tsx
 
-Lines of Code:
+Lines of Code: 0-300
 
 
 **Checklist **
@@ -20,7 +20,7 @@ Lines of Code:
 - [ ] SOLID Design Principles
 - **Comments:**  
 
-- [ ] Clearly Named Variables  
+- [x] Clearly Named Variables  
 - **Comments:**  
 
 - [ ] Testable
