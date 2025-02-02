@@ -2,7 +2,7 @@ Welcome to the term-project-2025-team-3 wiki!
 
 Test Plan:
 
-Deliverable 1:
+# Deliverable 1:
 
 Testing for Home Page: When running the folder on editor, the homepage opens without any error and displays the correct information as desired. Ensure that there are five different buttons setup on the homepage named as Vaccine Info, Clinic Information, Booking, Undefine, My Records.
 
