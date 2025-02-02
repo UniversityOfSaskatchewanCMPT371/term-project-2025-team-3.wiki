@@ -35,6 +35,9 @@ Project Manager: Trushank Lakdawala
 Build Master: Colin Retzlaff
  
 Developer/Tester: Nan Shan
+1. implementing vaccine feature: Est time 1h, Actual time: 1
+2. test plan discussion with test lead: 1 hour
+
  
 Test Lead: Udhav Walia
  
