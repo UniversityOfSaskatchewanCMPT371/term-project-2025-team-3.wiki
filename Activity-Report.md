@@ -25,7 +25,12 @@ Developer/Tester: Marziyeh Hassani Sangani
 Developer Lead: Conner Hnatiuk
  
 Project Manager: Trushank Lakdawala
- 
+1. Wrote Docuements on the Github Wiki 
+   - Team Roles 
+   
+
+
+
 Build Master: Colin Retzlaff
  
 Developer/Tester: Nan Shan
