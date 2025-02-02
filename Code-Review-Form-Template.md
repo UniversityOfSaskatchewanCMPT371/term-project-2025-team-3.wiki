@@ -15,7 +15,7 @@ File(s):
 Lines of Code:
 
 
-## Checklist ##
+**Checklist **
 
 - [ ] SOLID Design Principles
 - **Comments:**  
