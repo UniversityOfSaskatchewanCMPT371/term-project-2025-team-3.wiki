@@ -17,6 +17,10 @@ discussing them in the group
 
 5. Pair programming with Marzi: Time: 2h30m
 
+6. Tested Main: Est time: 1h, Actual time 2h30m
+- none of the tests work correctly, because jest
+- I'm not going to waste any more time trying to fix it
+
 Developer/Tester: Marziyeh Hassani Sangani
 1. Set up Expo and Andriod Studio Est Time: 50mins, Actual time: 2hrs 
 2. Pair programming with Alex: Time: 2h30m
