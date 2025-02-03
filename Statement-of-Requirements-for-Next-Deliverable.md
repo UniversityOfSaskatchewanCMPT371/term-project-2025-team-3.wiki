@@ -12,21 +12,21 @@ Testing proved to be difficult for such simple and small code but we created som
 
 
 
-### Moving Forward: Focus for Deliverable 2:
+### Moving Forward: Focus for Deliverable 2
 1. Creating the local clinic locations page 
-  - Having a simple display to show the map UI 
+     - Having a simple display to show the map UI 
 2. figuring out our free and local map API
-  - Research on free, offline maps to provide location based features
+     - Research on free, offline maps to provide location based features
 3. Enhance Homepage 
-  - Improve design based on stakeholder feedback
+     - Improve design based on stakeholder feedback
 4. Enhance Vaccine information according to Stakeholder
-  - Improve design based on stakeholder feedback
+     - Improve design based on stakeholder feedback
 5. Create a simple backend to keep our updated information 
-  - Develop a way to store critical information that requires updates often
+     - Develop a way to store critical information that requires updates often
 6. Create our user information page
-  - Have users be able to log their vaccines
+     - Have users be able to log their vaccines
 7. Improve testing accross the system 
-  - Using HuskyDev and Jest to its full capacity.
+     - Using HuskyDev and Jest to its full capacity.
    
 
 
