@@ -1,11 +1,11 @@
-1. Large scope, small group, limited time:  
+###1. Large scope, small group, limited time:  
 Our scope is very large. We have a small team and everyone has to learn a lot of new technology and 
 development processes. We will only have 3 people coding at a time, so we need to limit the scope.
   
 Mitigation Plan:  
 Our project has an adjustable scope so we can work with the stakeholders to find out what features they need the most.
   
-2. New technology:  
+###2. New technology:  
 React native, all our testing frameworks, MongoDB, Nest.js and typescript are completely new technologies to nearly everyone on our team.
 JavaScript is also new to a few of our team members. This is going to slow down development significantly at the start and likely
 lead to lower-quality code that needs to be refactored later. There is a good chance that this lack of knowledge will lead to group
@@ -19,7 +19,7 @@ We could work on learning it together. We could also try to limit the technologi
 Ensure that people have someone to contact if they need help. Make sure to check in on group member's progress and provide support if
 needed. Pair programming could help.
   
-3. Uncertainty of technological limitations:  
+###3. Uncertainty of technological limitations:  
 The project is built using frameworks such as React Native whitch is a bare-bones framework that uses the community to build many
 packages that are provided by most frameworks (I don't have an example, I just heard it before and assumed it was true). There is 
 a lot of uncertainty about how well these technologies will work together. They could lead to problems that lead to ad hoc solutions
@@ -28,7 +28,7 @@ that limit the program and are hard to maintain.
 Mitigation Plan:  
 Create spike prototypes. Discuss as a group solutions to conflicts with technologies and develop maintainable solutions. 
   
-4. Providing offline support:  
+###4. Providing offline support:  
 The app needs to connect to a database but still work if it is used offline. This is likely to lead to a lot of bugs
 that are hard to test for. An example of this is if the program is in a state where suddenly losing connection to wifi could
 lead to corruption of data in the database. Providing support for this also expands the scope significantly because it has to be
@@ -37,13 +37,13 @@ implemented in each part of the app.
 Mitigation Plan:  
 Creating a thorough plan on how to implement this will reduce the risk significantly.
   
-5. Building on Expo Emulators:
+###5. Building on Expo Emulators:
 Building on expo has been quite the challenge. Some of our computers are too slow or sometimes the application crashes and doesn't even start. We are having quite the trouble having an emulator running for an android phone. With some users being able too along with a limited amount of builds with the free trial it becomes very difficult to build many stages of our program
   
 Mitigation Plan:
 Possibly moving onto building on git or another system or we just start to use the web compiler where it shows our program on a website instead of a phone emulator.
   
-6. Lack of testing experience:  
+###6. Lack of testing experience:  
 Formal testing methods are new to me and most people in our group. Learning how to follow all of the practices involved in
 different types of testing is going to be challenging and it is possible that fear of writing proper unit tests
 that meet this class's standards is going to turn into fear of writing code. UI testing also seems like a challenging skill to 
@@ -54,14 +54,14 @@ Mitigation Plan:
 When tests people create are not thorough enough or don't meet standards, work with the test writer to create better ones.
 Pair programming between testers and developers will lead to more testable code.
   
-7. Providing multiple language support:  
+###7. Providing multiple language support:  
 This needs to be planned for from the start of development because it changes how every bit of text on the screen is displayed.
 This should also be integrated with native features on each platform to automatically use the default language on the device.
   
 Mitigation Plan:  
 Plan for it from the start. Make sure everyone knows how to use the module for managing language.
   
-8. Limited budget for servers means the database use should be limited:  
+###8. Limited budget for servers means the database use should be limited:  
 The database needs to potentially manage thousands of users, but the stakeholders want to self-host the server. This means that
 reads and writes need to be limited, but the database will also contain many files containing vaccine info that might be very 
 large and include images.
@@ -69,14 +69,14 @@ large and include images.
 Mitigation Plan:  
 Try to reduce unnecessary data being sent such as images and store data in compact file formats like txt documents instead of pdf.
   
-9. Testing for IOS:  
+###9. Testing for IOS:  
 Testing for IOS requires Apple hardware. This will limit testing for Apple hardware. Quickly checking what the app looks like on IOS
 during development will be limited to iPhone users.
   
 Mitigation Plan:  
 The Expo framework provides some tools for running cross-platform tests in the cloud.
   
-10. Changing stakeholder requirements:  
+###10. Changing stakeholder requirements:  
 This is always a possibility.
   
 Mitigation Plan:  
