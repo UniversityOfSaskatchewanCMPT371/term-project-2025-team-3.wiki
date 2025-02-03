@@ -17,12 +17,10 @@ discussing them in the group
 
 5. Pair programming with Marzi: Time: 2h30m
 
-
-
-
-
 Developer/Tester: Marziyeh Hassani Sangani
- 
+1. Set up Expo and Andriod Studio Est Time: 50mins, Actual time: 2hrs 
+2. Pair programming with Alex: Time: 2h30m
+
 Developer Lead: Conner Hnatiuk
 1. Setup the multilevel logging Est Time: 1 hour Actual Time: 1 hour
    - Setup [Winston](https://github.com/winstonjs/winston) but then realized it does not work with expo/react-native
@@ -39,8 +37,11 @@ Project Manager: Trushank Lakdawala
    - Team Roles 
    - Code Review Form
    - Code Review Guidelines
+   - Mini-Milestones
+   - Statement of Requirments
 2. Organized Jira and assigned tasks
 3. Communicated with Stakeholder to set up meetings
+4. Overview and Hand-in procedures
 
 Build Master: Colin Retzlaff
 1. Setting up Github actions to build project Est time: 2h. Actual time: 4h. (in progress)
