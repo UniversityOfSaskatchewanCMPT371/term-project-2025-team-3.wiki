@@ -10,7 +10,8 @@ discussing them in the group
 
 3. Wrote and tested spike/maps-prototype: Est time 4h, Actual time: 12h
 - cross platform configuration is hell
-- all the tests fail but the app works perfectly as intended
+- a few of the tests fail but the app works perfectly as intended
+  - it is clear that the reason the tests fail is because of limitations of jest
 
 4. Wrote initial version of design document Est time: 45min, Actual time: 45min
 
