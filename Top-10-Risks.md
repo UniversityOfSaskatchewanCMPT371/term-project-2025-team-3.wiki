@@ -20,7 +20,7 @@ Ensure that people have someone to contact if they need help. Make sure to check
 needed. Pair programming could help.
   
 ### 3. Uncertainty of technological limitations:  
-The project is built using frameworks such as React Native whitch is a bare-bones framework that uses the community to build many
+The project is built using frameworks such as React Native which is a bare-bones framework that uses the community to build many
 packages that are provided by most frameworks (I don't have an example, I just heard it before and assumed it was true). There is 
 a lot of uncertainty about how well these technologies will work together. They could lead to problems that lead to ad hoc solutions
 that limit the program and are hard to maintain.
@@ -44,7 +44,7 @@ Mitigation Plan:
 Possibly moving onto building on git or another system or we just start to use the web compiler where it shows our program on a website instead of a phone emulator.
   
 ### 6. Lack of testing experience:  
-Formal testing methods are new to me and most people in our group. Learning how to follow all of the practices involved in
+Formal testing methods are new to most people in our group. Learning how to follow all of the practices involved in
 different types of testing is going to be challenging and it is possible that fear of writing proper unit tests
 that meet this class's standards is going to turn into fear of writing code. UI testing also seems like a challenging skill to 
 learn because you have to write code to interact with an app. The lack of experience testing will also lead to the code not being written
@@ -80,4 +80,4 @@ The Expo framework provides some tools for running cross-platform tests in the c
 This is always a possibility.
   
 Mitigation Plan:  
-Do our best to gain a full understanding of the stake holders current plans at the beginning.
+Do our best to gain a full understanding of the stakeholders current plans at the beginning.
