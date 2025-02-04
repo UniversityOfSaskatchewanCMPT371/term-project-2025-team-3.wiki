@@ -21,6 +21,8 @@ discussing them in the group
 - none of the tests work correctly, because jest
 - I'm not going to waste any more time trying to fix it
 
+7. Code review with the team Est Time: 1.5h Actual Time: 1h30m
+
 Developer/Tester: Marziyeh Hassani Sangani
 1. Set up Expo and Andriod Studio Est Time: 50mins, Actual time: 2hrs 
 2. Pair programming with Alex: Time: 2h30m
