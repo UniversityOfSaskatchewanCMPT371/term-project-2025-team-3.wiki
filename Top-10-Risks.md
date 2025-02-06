@@ -1,9 +1,8 @@
-### 1. Large scope, small group, limited time:  
-Our scope is very large. We have a small team and everyone has to learn a lot of new technology and 
-development processes. We will only have 3 people coding at a time, so we need to limit the scope.
-  
+### 1. Communication:  
+Lack of coordination could lead to the tasks not being completed correctly (lack of detailed requirements) and tasks not being distributed equally. This can also lead to problems that are recognized early not being solved because they are not communicated to other people in the group and addressed. 
+
 Mitigation Plan:  
-Our project has an adjustable scope so we can work with the stakeholders to find out what features they need the most.
+More pair programming. Create a system for any member of the group to communicate potential issues in design easily in a way that ensures that they are addressed and not forgotten about.
   
 ### 2. New technology:  
 React native, all our testing frameworks, MongoDB, Nest.js and typescript are completely new technologies to nearly everyone on our team.
