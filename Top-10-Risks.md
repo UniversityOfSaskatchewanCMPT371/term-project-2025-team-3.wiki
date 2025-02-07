@@ -1,4 +1,4 @@
-### 1. Lack of Communication:  Probability: high, Severity: high
+### 1. Lack of Communication:  Probability: high, Severity: medium  
 Lack of coordination could lead to the tasks not being completed correctly (lack of detailed requirements) and tasks not being distributed equally. This can also lead to problems that are recognized early not being solved because they are not communicated to other people in the group and addressed. 
 
 Mitigation Plan:  
@@ -25,7 +25,7 @@ Contingency Plan:
 This is also similar to the mitigation plan, but if worse comes to worse and time is very limited, the best option is to re-assign people to parts of the project that they are the most capable of (while still spreading the workload evenly). After the deliverable is done ensure that pair programming is used to help spread knowledge.
 
   
-### 3. Uncertainty of technological limitations:  
+### 3. Technological limitations:  Probability: high, Severity high  
 The project is built using frameworks such as React Native which is a bare-bones framework that uses the community to build many
 packages that are provided by most frameworks (I don't have an example, I just heard it before and assumed it was true). There is 
 a lot of uncertainty about how well these technologies will work together. They could lead to problems that lead to ad hoc solutions
@@ -33,22 +33,31 @@ that limit the program and are hard to maintain.
   
 Mitigation Plan:  
 Create spike prototypes. Discuss as a group solutions to conflicts with technologies and develop maintainable solutions. 
+
+Contingency Plan:
+Find alternative technologies, and implement them. If the problem is a technology that is needed to meet a specific requirement we could see if there is another way to get the functionality the stakeholder needs without it, by working with the stakeholder to find the solution. 
+
   
-### 4. Stress caused by limited time:  
+### 4. Stress caused by limited time: Severity: medium, Risk: high  
 The first deliverable demonstrated just how stressful due dates in a large group project can be. Problems with technology multiplied the stress. Personal conflicts between people are also much more likely when people are under high stress. Another problem that leads to limited time in a large project is that everyone is waiting for someone else to tell them what to do.
   
 Mitigation Plan:  
 Start early, don't procrastinate and be proactive. Starting early and creating a plan to complete your portion of the deliverable before the feature freeze would prevent this. To fix the problem of waiting to be assigned work sometimes it is better to contact the PM and dev/test lead than to wait for them to assign work.
 
+Contingency Plan:
+Create a plan that involves reducing the scope of the deliverable so it can all be completed on time. Plan a group meeting to get a complete understanding of the problems facing each team member and coordinate as a group to solve them.
 
 
-### 5. Building on Expo Emulators:
+### 5. Problems Building on Expo: Severity: medium, Risk high  
 Building on expo has been quite the challenge. Some of our computers are too slow or sometimes the application crashes and doesn't even start. We are having quite the trouble having an emulator running for an android phone. With some users being able too along with a limited amount of builds with the free trial it becomes very difficult to build many stages of our program
   
 Mitigation Plan:
 Possibly moving onto building on git or another system or we just start to use the web compiler where it shows our program on a website instead of a phone emulator.
+
+Contingency plan:
+Switch to react native without expo or flutter.
   
-### 6. Lack of testing experience:  
+### 6. Problems with testing caused by a lack of testing experience: Severity: medium, Probability: high  
 Formal testing methods are new to most people in our group. Learning how to follow all of the practices involved in
 different types of testing is going to be challenging and it is possible that fear of writing proper unit tests
 that meet this class's standards is going to turn into fear of writing code. UI testing also seems like a challenging skill to 
@@ -58,31 +67,46 @@ in a way that is easy to test.
 Mitigation Plan:  
 When tests people create are not thorough enough or don't meet standards, work with the test writer to create better ones.
 Pair programming between testers and developers will lead to more testable code.
+
+Contingency plan:
+If specific tests are not working properly document that they are not finished and move on to writing other ones. Do not get stuck on writing a test for hours. Go back to the tests that are not working when the others are done.
+
+
   
-### 7. Providing multiple language support:  
-This needs to be planned for from the start of development because it changes how every bit of text on the screen is displayed.
-This should also be integrated with native features on each platform to automatically use the default language on the device.
+### 7. ???: Severity: ???, Probability: ???  
+Mitigation Plan:  
+Contingency plan:
+
+  
+### 8. Being unable to find a location to host our files:  
+We want to host some files on a server. Our stakeholder said that they might have a location in their department host them. If this is not possible then the next option would be to pay someone to host it, but they sound like they want to avoid monthly fees.
+
   
 Mitigation Plan:  
-Plan for it from the start. Make sure everyone knows how to use the module for managing language.
+Find out if it is going to work to host the files by planning a meeting soon. 
+
+Contingency plan:
+Build the files into the app. This way they don't need to be served, but they can only be modified by updating the app.
+
+
   
-### 8. Limited budget for servers means the database use should be limited:  
-The database needs to potentially manage thousands of users, but the stakeholders want to self-host the server. This means that
-reads and writes need to be limited, but the database will also contain many files containing vaccine info that might be very 
-large and include images.
-  
-Mitigation Plan:  
-Try to reduce unnecessary data being sent such as images and store data in compact file formats like txt documents instead of pdf.
-  
-### 9. Testing for IOS:  
+### 9. Problems caused by limited ability to test on IOS: Severity: medium, Probability: medium  
+
 Testing for IOS requires Apple hardware. This will limit testing for Apple hardware. Quickly checking what the app looks like on IOS
 during development will be limited to iPhone users.
   
 Mitigation Plan:  
 The Expo framework provides some tools for running cross-platform tests in the cloud.
+
+Contingency plan:
+If the app is not working on IOS we can delegate the task of fixing it to people with the hardware to test it.
+
   
-### 10. Changing stakeholder requirements:  
+### 10. Changing stakeholder requirements: Severity: medium, Probability: medium   
 This is always a possibility.
   
 Mitigation Plan:  
-Do our best to gain a full understanding of the stakeholders current plans at the beginning.
+Do our best to gain a full understanding of the stakeholders' plans at the beginning.
+
+Contingency plan:
+Create a plan to implement the new requirements and implement it. If we are close to the end of a deliverable wait until after it to implement the new plan.
