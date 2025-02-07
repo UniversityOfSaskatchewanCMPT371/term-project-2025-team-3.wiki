@@ -1,11 +1,14 @@
-### 1. Communication:  
+### 1. Lack of Communication:  Probability: high, Severity: high
 Lack of coordination could lead to the tasks not being completed correctly (lack of detailed requirements) and tasks not being distributed equally. This can also lead to problems that are recognized early not being solved because they are not communicated to other people in the group and addressed. 
 
 Mitigation Plan:  
-More pair programming. Create a system for any member of the group to communicate potential issues in design easily in a way that ensures that they are addressed and not forgotten about.
+More pair programming. Make sure specific group members are not being ignored or forgotten about, you can do this by asking yourself if there is anybody who is affected by this meeting that was not invited. It sounds stupid, but it is a problem. Use GitHub issues to communicate issues and have them addressed.
+
+Contingency plan: 
+This is a problem that is continuously affecting the project but is at risk of becoming endemic, so the contingency plan includes the mitigation plan. The contingency plan will also include increasing the number of group meetings. These meetings must be structured and serve a clear purpose.
   
-### 2. New technology:  
-React native, all our testing frameworks, MongoDB, Nest.js and typescript are completely new technologies to nearly everyone on our team.
+### 2. Challenges Learning and Using New technology: Probability: high, Severity: high
+React native, all our testing frameworks, Nest.js and typescript are completely new technologies to nearly everyone on our team.
 JavaScript is also new to a few of our team members. This is going to slow down development significantly at the start and likely
 lead to lower-quality code that needs to be refactored later. There is a good chance that this lack of knowledge will lead to group
 members avoiding working on the project because of the fear of the overwhelming amount of things to learn. This will lead to the people
@@ -17,6 +20,10 @@ Mitigation Plan:
 We could work on learning it together. We could also try to limit the technologies each person has to know by assigning different tasks.
 Ensure that people have someone to contact if they need help. Make sure to check in on group member's progress and provide support if
 needed. Pair programming could help.
+
+Contingency Plan:
+This is also similar to the mitigation plan, but if worse comes to worse and time is very limited, the best option is to re-assign people to parts of the project that they are the most capable of (while still spreading the workload evenly). After the deliverable is done ensure that pair programming is used to help spread knowledge.
+
   
 ### 3. Uncertainty of technological limitations:  
 The project is built using frameworks such as React Native which is a bare-bones framework that uses the community to build many
@@ -27,15 +34,14 @@ that limit the program and are hard to maintain.
 Mitigation Plan:  
 Create spike prototypes. Discuss as a group solutions to conflicts with technologies and develop maintainable solutions. 
   
-### 4. Providing offline support:  
-The app needs to connect to a database but still work if it is used offline. This is likely to lead to a lot of bugs
-that are hard to test for. An example of this is if the program is in a state where suddenly losing connection to wifi could
-lead to corruption of data in the database. Providing support for this also expands the scope significantly because it has to be
-implemented in each part of the app.
+### 4. Stress caused by limited time:  
+The first deliverable demonstrated just how stressful due dates in a large group project can be. Problems with technology multiplied the stress. Personal conflicts between people are also much more likely when people are under high stress. Another problem that leads to limited time in a large project is that everyone is waiting for someone else to tell them what to do.
   
 Mitigation Plan:  
-Creating a thorough plan on how to implement this will reduce the risk significantly.
-  
+Start early, don't procrastinate and be proactive. Starting early and creating a plan to complete your portion of the deliverable before the feature freeze would prevent this. To fix the problem of waiting to be assigned work sometimes it is better to contact the PM and dev/test lead than to wait for them to assign work.
+
+
+
 ### 5. Building on Expo Emulators:
 Building on expo has been quite the challenge. Some of our computers are too slow or sometimes the application crashes and doesn't even start. We are having quite the trouble having an emulator running for an android phone. With some users being able too along with a limited amount of builds with the free trial it becomes very difficult to build many stages of our program
   
