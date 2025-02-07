@@ -68,4 +68,29 @@ Test Lead: Udhav Walia
    - Tested react native components and created test file for vaccine-info.tsx file to test the search bar and remove and add functions for the vaccine list as well as created a testing doc explaining the testing for deliverable_1. (45 mins).
 
 3. Test plan discussions with tester (nan) : 1 hour
+
+
+
+# Deliverable 2
+
+Risk Manager/Developer: Alex Friesen
+
+1. Updated test plan: est time: 1h actual time 1h15m
+
+
+Developer: Marziyeh Hassani Sangani
+
+Developer Lead: Conner Hnatiuk
  
+Project Manager: Trushank Lakdawala
+ 
+Tester: Nan Shan
+
+Build Master: Colin Retzlaff
+
+Test Lead: Udhav Walia
+
+
+ 
+
+
