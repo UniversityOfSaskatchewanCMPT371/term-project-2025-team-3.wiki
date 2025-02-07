@@ -1,13 +1,20 @@
 ## Libraries
 
+### Testing
+
+- [Maestro](https://github.com/mobile-dev-inc/Maestro/tree/main/.github/workflows)
 - [Husky (git hooks)](https://github.com/typicode/husky)
 - [Jest Docs](https://jestjs.io/docs/getting-started)
+
+### Development
+
+- [React-Native-Logs](https://github.com/mowispace/react-native-logs#readme)
 
 ## Typescript/Javascript
 
 - [Typescript Documentation](https://www.typescriptlang.org/docs/)
 
-## React Native
+## React Native Specific
 
 - [Testing React Native](https://reactnative.dev/docs/testing-overview) 
 - 
