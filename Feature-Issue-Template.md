@@ -6,8 +6,6 @@
 
 - [ ] Backend/Data
 
-Explain the feature
-
 ## Feature Requirements
 
 
