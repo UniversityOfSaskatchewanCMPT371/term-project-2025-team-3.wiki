@@ -1,18 +1,18 @@
 ### What architecture is affected by this feature
 
-\- [ ] Frontend/Visual
+- [ ] Frontend/Visual
 
-\- [ ] Backend/Logic
+- [ ] Backend/Logic
 
-\- [ ] Backend/Data
+- [ ] Backend/Data
 
 Explain the feature
 
 ## Feature Requirements
 
-\
-\### Function\
-Describe the feature and details about implementation.\
+
+### Function
+Describe the feature and details about implementation.
 
 
 ### Visual
