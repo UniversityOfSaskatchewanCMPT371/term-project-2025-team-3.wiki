@@ -76,7 +76,7 @@ Test Lead: Udhav Walia
 Risk Manager/Developer: Alex Friesen
 
 1. Updated test plan: est time: 1h actual time 1h15m
-
+2. [Feature] Location Data #14: est time: 5h, actual time 3h (so far)
 
 Developer: Marziyeh Hassani Sangani
 
