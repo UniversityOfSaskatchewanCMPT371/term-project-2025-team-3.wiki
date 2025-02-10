@@ -77,8 +77,11 @@ Risk Manager/Developer: Alex Friesen
 
 1. Updated test plan: est time: 1h actual time 1h15m
 2. [Feature] Location Data #14: est time: 5h, actual time 3h (so far)
+3. Pair programming with Marzi: time: 1h30m
 
 Developer: Marziyeh Hassani Sangani
+1. Pair programming with Alex: time: 1h30m
+
 
 Developer Lead: Conner Hnatiuk
  
