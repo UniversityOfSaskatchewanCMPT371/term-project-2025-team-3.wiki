@@ -46,6 +46,6 @@ For this deliverable we decided to not switch any major lead roles. One of the c
 
 **Developer:** Nan Shan, Alex Friesen 
 
-**Tester:** Marziyeh Sangani
+**Tester:** Marziyeh Sangani, Collin Retzlaff
 
 
