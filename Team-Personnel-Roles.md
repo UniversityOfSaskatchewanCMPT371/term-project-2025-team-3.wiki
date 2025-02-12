@@ -27,7 +27,7 @@ Trushank Lakdawala <brk>
 **The risk manager** is in charge of proactive risk scanning. They update the "Top 10 Risks" document often adding in new concers of risk from team members and from assessing risk exposure.
 
 ## Developer/Tester
- Marziyeh Hassani Sangani <br>
+ Marziyeh Hassani Sangani <brk>
  Nan Shan <brk>
  Alex Friesen <brk>
 
