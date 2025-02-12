@@ -29,5 +29,6 @@ Trushank Lakdawala <brk>
 ## Developer/Tester
  Marziyeh Hassani Sangani <br>
  Nan Shan <brk>
+ Alex Friesen <brk>
 
 **The developers/testers** are in charge of completing the tasks assigned to them via Jira or GitHub. They ensure unit tests are written for their program and constant communciation is kept from them and their respected leaders.
