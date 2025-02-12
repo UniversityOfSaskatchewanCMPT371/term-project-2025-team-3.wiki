@@ -1,4 +1,7 @@
-## Deliverable 1 -> Deliverable 2 
+## Deliverable 1 
+
+### Requriments for the System
+In Deliverable 1, the requirements for our system were to create a Immunization mobile application for parents to use to keep track of their immunizations for their children. The main goals for the app are to have a an offline, clinic information page for local clinic's in the users area. Where they would list the clinics contact information. A vaccine information page that would list the vaccines that are being administered and also the information about them. A clinic map aswell to see clinics in an area of close to the user and also a Personal Data page to log immunizations. These were the requirments given to us by our stakeholder, they also told to use the SHA websites to get all of our information from. 
 
 ### Current System State
 The current state of our system is small. For this deliverable we have created our Homepage and our Vaccine information page. These were created to test out how our tech stack would function and how we would go about testing our program. 
@@ -39,8 +42,11 @@ Testing proved to be difficult for such simple and small code but we created som
      - Fleshed out unit tests for UI files
      - Improved test plan for all developers to understand
 
-   
+  
+## Deliverable 2
 
+### Requirements for the System
+From deliverable 1 to deliverable 2 we had a vital meeting with our stakeholder that cleared up our requirments and our most important features. Within this meeting we decided to switch to an **online** application. This saves us alot of unnecessary  
 
 
 
