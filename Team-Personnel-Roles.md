@@ -27,8 +27,6 @@ Trushank Lakdawala <brk>
 **The risk manager** is in charge of proactive risk scanning. They update the "Top 10 Risks" document often adding in new concers of risk from team members and from assessing risk exposure.
 
 ## Developer/Tester
- Marziyeh Hassani Sangani <brk>
- Nan Shan <brk>
- Alex Friesen <brk>
+ Marziyeh Hassani Sangani | Nan Shan | Alex Friesen |
 
 **The developers/testers** are in charge of completing the tasks assigned to them via Jira or GitHub. They ensure unit tests are written for their program and constant communciation is kept from them and their respected leaders.
