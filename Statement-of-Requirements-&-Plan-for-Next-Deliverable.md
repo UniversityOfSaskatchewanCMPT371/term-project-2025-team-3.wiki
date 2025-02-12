@@ -48,5 +48,6 @@ Testing proved to be difficult for such simple and small code but we created som
 ### Requirements for the System
 From deliverable 1 to deliverable 2 we had a vital meeting with our stakeholder that cleared up our requirments and our most important features. Within this meeting we decided to switch to an **online** application. This saves us alot of unnecessary trouble on the having to update the information and fetching it from the website. Instead we all agreed to have a link that sends us to the relevent page for the information we needed.   
 
+Secondly, we got our most important features outlined. The stakeholder would like the nearest clinic information page AND vaccine information page along with a home page to be created and well working by the end of the project. She insisted that we cut out the personal information page because clients did not want to input their own data and instead have it connected by SHA later down the line.
 
 
