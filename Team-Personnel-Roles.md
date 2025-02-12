@@ -30,3 +30,22 @@ Trushank Lakdawala <brk>
 | Marziyeh Hassani Sangani | Nan Shan | Alex Friesen |
 
 **The developers/testers** are in charge of completing the tasks assigned to them via Jira or GitHub. They ensure unit tests are written for their program and constant communciation is kept from them and their respected leaders.
+
+# Deliverable 2
+For this deliverable we decided to not switch any major lead roles. One of the concerns we had for this change was that deliverable 1 was such a quick turn around we never got the full experience of our roles. Along with that, we also we're setting everything up so changing leaders in time of uncertainty would've been unfair to the new leaders coming in. Althought we did change some members from Developer to Tester reflected here:
+
+**Project Manager: ** Trushank Lakdawala
+
+**Lead Developer: ** Conner Hnatiuk
+
+**Lead Tester: ** Udhav Walia
+
+**Build Master: ** Collin Retzlaff
+
+**Risk Manager: ** Alex Friesen
+
+**Developer: ** Nan Shan, Alex Friesen 
+
+**Tester: ** Marziyeh Hassani Sangani
+
+
