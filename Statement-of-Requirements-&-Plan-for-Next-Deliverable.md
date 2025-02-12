@@ -46,7 +46,7 @@ Testing proved to be difficult for such simple and small code but we created som
 ## Deliverable 2
 
 ### Requirements for the System
-From deliverable 1 to deliverable 2 we had a vital meeting with our stakeholder that cleared up our requirments and our most important features. Within this meeting we decided to switch to an **online** application. This saves us alot of unnecessary  
+From deliverable 1 to deliverable 2 we had a vital meeting with our stakeholder that cleared up our requirments and our most important features. Within this meeting we decided to switch to an **online** application. This saves us alot of unnecessary trouble on the having to update the information and fetching it from the website. Instead we all agreed to have a link that sends us to the relevent page for the information we needed.   
 
 
 
