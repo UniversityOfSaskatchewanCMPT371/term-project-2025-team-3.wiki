@@ -42,7 +42,7 @@
   - Accurate, safe information  
   - Booking system  
 
-# 3 Feb 2025 | CMPT 371 Meeting
+# Meeting Notes Febraury 3rd 2025 
 
 **Attendees**: Trushank, Nan, Alex, Conner
 
