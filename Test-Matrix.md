@@ -7,36 +7,11 @@
 
 ### Tests for [Feature] Location Data #14
 
-#### LocationData.isEnabled
-<table border="1" cellspacing="0" cellpadding="4">
-  <thead>
-    <tr>
-      <th>Test Name</th>
-      <th>Description</th>
-      <th>Purpose</th>
-      <th>Status</th>
-      <th>Written By</th>
-      <th>File</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>test isEnabled true</td>
-      <td>Verifies that <code>isEnabled()</code> returns true when location services are enabled.</td>
-      <td>Confirm correct behaviour when services are available.</td>
-      <td>Passed</td>
-      <td>Alex Friesen</td>
-      <td>services/__tests__/LocationData.test.ts</td>
-    </tr>
-    <tr>
-      <td>test isEnabled false</td>
-      <td>Verifies that <code>isEnabled()</code> returns false when location services are disabled.</td>
-      <td>Confirm correct behaviour when services are not available.</td>
-      <td>Passed</td>
-      <td>Alex Friesen</td>
-      <td>services/__tests__/LocationData.test.ts</td>
-    </tr>
-  </tbody>
+| Test Name             | Description                                                            | Purpose                                                | Status  | Written By | File                 |
+|-----------------------|------------------------------------------------------------------------|--------------------------------------------------------|---------|------------|----------------------|
+| test isEnabled true   | Verifies that `isEnabled()` returns true when location services are enabled. | Confirm correct behavior when services are available.  | Passed  | Alex Friesen   | `services/__tests__/LocationData.test.ts` |
+| test isEnabled false  | Verifies that `isEnabled()` returns false when location services are disabled. | Confirm correct behavior when services are not available.| Passed  | Alex Friesen   | `services/__tests__/LocationData.test.ts` |
+
 
 
 
