@@ -48,7 +48,7 @@
 
 ---
 
-## Notes
+Notes
 
 - A new homepage design, similar to the **NYT** layout
 - Possible "closet location" feature
@@ -70,7 +70,7 @@
 
 ---
 
-## Action Items
+Action Items
 
 1. Gather **Clinic Information**
 2. Create a **Clinic Information Page**
