@@ -9,6 +9,8 @@
 ### Development
 
 - [React-Native-Logs](https://github.com/mowispace/react-native-logs#readme)
+- [Expo SQLite](https://docs.expo.dev/versions/latest/sdk/sqlite/)
+- [Expo Filesystem](https://docs.expo.dev/versions/latest/sdk/filesystem/)
 
 ## Typescript/Javascript
 
@@ -17,9 +19,10 @@
 ## React Native Specific
 
 - [Testing React Native](https://reactnative.dev/docs/testing-overview) 
-- 
 
 ## SHA Resources
 - [When to get immunized (ages)](https://www.saskatchewan.ca/residents/health/accessing-health-care-services/immunization-services/when-to-get-immunized)
 - [Children's Health Info](https://www.saskhealthauthority.ca/your-health/conditions-illnesses-services-wellness/all-z/immunizations/childrens-health-immunizations)
 - [Clinic Locations](https://www.saskhealthauthority.ca/your-health/conditions-illnesses-services-wellness/all-z/immunizations/immunizations-services-and-locations)
+- [Parent's Guide to Vaccinations (PDFs)](https://www.canada.ca/en/public-health/services/publications/healthy-living/parent-guide-vaccination.html)
+- [Immunization Forms and Fact Sheets (PDFs)](https://www.saskatchewan.ca/residents/health/accessing-health-care-services/immunization-services/immunization-forms-and-fact-sheets)
