@@ -83,6 +83,7 @@ Risk Manager/Developer: Alex Friesen
 
 Developer: Marziyeh Hassani Sangani
 1. Pair programming with Alex: time: 2h
+2. [Feature] Scrape and format clinic data #17: est time: 2h, actual time: 4h
 
 
 Developer Lead: Conner Hnatiuk
