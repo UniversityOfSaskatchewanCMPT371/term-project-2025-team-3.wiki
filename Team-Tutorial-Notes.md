@@ -10,3 +10,6 @@ This was created after some confusion over code reviews had risen in the group, 
 
 ### Conner's USB Installation
 Conner has been helping team members install Expo and get it working on their computers through a USB installation which he has been helping out with.
+
+### Pair Programming
+There has been quite a few instances of pair programming with Marzi and Alex where they program together and help each other out with their coding. 
