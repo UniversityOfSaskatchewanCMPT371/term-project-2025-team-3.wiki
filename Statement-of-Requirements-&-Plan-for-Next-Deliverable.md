@@ -57,3 +57,13 @@ We've got quite a bit of moving pieces now. Clinic data and information has been
 The testers and testing team have done an excellent job of drastically improving the tessting. There is a more robust test document along with a test matrix. We have began to use Maestro for our UI testing along with incorporating Jest for our functional testing. 
  
 ### Moving Forward: Focus for Deliverable 3
+1. Create Clinic information Page
+   - Opening, Location, 
+2. Create the Vaccine information Page
+   - Vaccine specific, lead to links to a page
+3. Enchance UI Designs for Usask Colours
+   - specified by Stakeholder
+4. Incorporate database into system 
+   - Ensure ORM functions properly
+5. Improve Testing overall 
+   - Create more testing for database intregation 
