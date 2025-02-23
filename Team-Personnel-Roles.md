@@ -48,4 +48,5 @@ For this deliverable we decided to not switch any major lead roles. One of the c
 
 **Tester:** Marziyeh Sangani, Collin Retzlaff
 
+Conner and Alex and Marziyeh also helped with the testing of their functions.
 
