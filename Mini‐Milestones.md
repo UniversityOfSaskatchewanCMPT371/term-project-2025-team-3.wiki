@@ -1,3 +1,4 @@
+# Deliverable 1
 ## Goals and Requirements
 
 ### 1. Team Coordination and Communication
@@ -33,3 +34,40 @@ Organize documentation to prepare for hand-in
    - Revise with other team members to ensure all writing is accurate
    - Create a google drive for hand-in process 
    - Choose between GitHub wiki or Google docs 
+
+# Deliverable 2 
+## Goals and Requirements
+
+### 1. Team Coordination and Communication
+Have every team member on the same page
+   - Ensure communication over the break
+   - Have two meetings 
+   - Conduct code/document review
+   - Become organized and have attention to detail
+
+### 2. Development
+Scrape our data and begin to create the Clinic + Vaccine info pages
+   - Scrape Clinic information
+   - Scrape Vaccine information
+   - Create Interfaces for both 
+
+
+### 3. Testing + QA
+Ensure Maestro testing with UI elements. Have Jest do automatic testing
+   - Use Maestro for button click tests
+   - Have Jest test functions 
+   - More documentation on testing
+
+### 4. Version Control
+Have proper tagging for handing in and ensure proper pushes and pulls on respective branches
+   - Tag our final deliverable
+   - Have 2 people review our merge requests
+   - Have each developer push to Develop branch
+   - Testers push to Test branch
+
+### 5. Documentation
+More robust documentation of team meetings and proper requirments.
+   - Update documents, professor has to us too. 
+   - Create new documents on team meetings, tutorials
+   - Create a test matrix and larger test plan 
+   - Use Typedoc for code documentation.
