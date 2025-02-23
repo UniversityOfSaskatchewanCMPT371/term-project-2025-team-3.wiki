@@ -78,6 +78,8 @@ Risk Manager/Developer: Alex Friesen
 1. Updated test plan: est time: 1h actual time 1h15m
 2. [Feature] Location Data #14: est time: 5h, actual time 5h
 3. Pair programming with Marzi: time: 2h
+4. [Feature] Retrieve and store clinic data #12 est time 8hr, actual time 16hr
+
 
 Developer: Marziyeh Hassani Sangani
 1. Pair programming with Alex: time: 2h
