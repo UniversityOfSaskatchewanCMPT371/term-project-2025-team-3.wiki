@@ -73,9 +73,18 @@ If specific tests are not working properly document that they are not finished a
 
 
   
-### 7. ???: Severity: ???, Probability: ???  
+### 7. The ORM causes problems in development: Severity: medium, Probability: low  
+We have our own ORM. It is very simple and only has a few of the features that most orms have.  
+In the orm's defence, it is better than writing it in raw sql because sql is not easy to maintain or modify.  
+We are mostly done with writing code that uses the database so the probability that this leads to a problem is  
+low.
+
 Mitigation Plan:  
+When planning future parts of the project keep in mind what sql operations will be needed and if the orm will limit  
+them. If more features are required from the orm plan them and create an issue for them.
+
 Contingency plan:
+If there is no way for your feature to be completed using the orm (even if you add functionality to it). Just store stuff using expo storage libraries. You don't need sql for what you are doing.
 
   
 ### 8. Being unable to find a location to host our files:  
