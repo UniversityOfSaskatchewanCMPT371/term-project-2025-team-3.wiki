@@ -98,7 +98,11 @@ Test Lead: Udhav Walia
 
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
-| Create Document | Trushank | 1 Hour | 1 Hour| Smth smth |
-
+| Updated test plan | Alex Friesen | 1h | 1h15m |
+| [Feature] Location Data #14 | Alex Friesen | 5h | 5h |
+| Pair programming with Marzi | Alex Friesen | 2h | 2h |
+| [Feature] Retrieve and store clinic data #12 | Alex Friesen | 8h | 16h |
+| Pair programming with Alex | Marziyeh Hassani Sangani | 2h | 2h |
+| [Feature] Scrape and format clinic data #17 | Marziyeh Hassani Sangani | 2h | 4h |
 
 
