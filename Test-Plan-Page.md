@@ -36,23 +36,23 @@ Testing Vaccine-info.txx file – Testing the vaccine-info.txx file requires add
 
 **Testing Strategy**:
 
-  Functional Testing:
+   Functional Testing:
      - Unit Testing - Testing the individual functions and methods of backend services and validating they are correct.
      - Database Testing - Testing the integrity and the correctness of the data stored in the database.
      - Validating proper execution of backend rules.
 
-  Performance Testing:
+   Performance Testing:
      - Loading Testing - Testing the backend under few and high loads (with large number of requests).
 
-  Database Testing:
+   Database Testing:
      - Ensuring the correct data storage and retrieval along with consistency.
      - Testing efficiency of the database queries(Sqlite) and its performance.
      - Testing the data restoring and is updated correctly in the database.
 
-  Error Handling:
+   Error Handling:
      - Ensuring that proper and consistent error codes are returned. Verifying error logs.
 
-  Integration Testing:
+   Integration Testing:
      - Testing interactions with in the backend components - services, databases.
      - Testing multiple functions at a time and ensuring they work and execute correctly.
 
