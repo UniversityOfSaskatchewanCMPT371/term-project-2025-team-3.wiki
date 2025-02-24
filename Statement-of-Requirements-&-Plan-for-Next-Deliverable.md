@@ -51,7 +51,7 @@ From deliverable 1 to deliverable 2 we had a vital meeting with our stakeholder 
 Secondly, we got our most important features outlined. The stakeholder would like the nearest clinic information page AND vaccine information page along with a home page to be created and well working by the end of the project. She insisted that we cut out the personal information page because clients did not want to input their own data and instead have it connected by SHA later down the line.
 
 ### Current System State
-We've got quite a bit of moving pieces now. Clinic data and information has been parsed from the websites and resources given to us by our stakeholder. Our developers have created an ORM for the data. We having also created interfaces for clinic data and have a page for that. Right now we've got our information and the project is ready to move forward and start to put all the pieces together. For documentation we've got Typedoc working for us which is an incredible way for us to write our docs for code and have them outside of our programming files.
+We've got quite a bit of moving pieces now. Clinic data and information has been parsed from the websites and resources given to us by our stakeholder. Our developers have created an ORM for the data. We having also created interfaces for clinic data. Right now we've got our information and the project is ready to move forward and start to put all the pieces together. For documentation we've got Typedoc working for us which is an incredible way for us to write our docs for code and have them outside of our programming files.
 
 ### Testing and Challenges
 The testers and testing team have done an excellent job of drastically improving the tessting. There is a more robust test document along with a test matrix. We have began to use Maestro for our UI testing along with incorporating Jest for our functional testing. 
@@ -67,3 +67,4 @@ The testers and testing team have done an excellent job of drastically improving
    - Ensure ORM functions properly
 5. Improve Testing overall 
    - Create more testing for database intregation 
+   - More UI testing
