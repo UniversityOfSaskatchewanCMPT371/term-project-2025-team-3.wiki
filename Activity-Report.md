@@ -105,5 +105,12 @@ Test Lead: Udhav Walia
 | [Feature] Retrieve and store clinic data #12 | Alex Friesen | 8h | 16h |
 | Pair programming with Alex | Marziyeh Hassani Sangani | 2h | 2h |
 | [Feature] Scrape and format clinic data #17 | Marziyeh Hassani Sangani | 2h | 4h |
+| Created issue templates | Conner Hnatiuk | 1h | 2h|
+| Created new issues and labels| Conner Hnatiuk | 2h | 3h |
+| Redesigned homepage, new subpages | Conner Hnatiuk | 3h | 3h |
+| [Feature] Cross Page Header #16 | Conner Hnatiuk | 1h | 1.5h |
+| [Feature] Retrieve and store Vaccine PDFs and info #25 (Partial) | Conner Hnatiuk | 6h | 8h |
+
+
 
 
