@@ -270,17 +270,7 @@
 |-----------------------------|-----------------------------------------------------------------------------|----------------------------------------------------------------|---------|------------|----------------------|
 
 | test get remote vaccine list version | Retrieves the remote vaccine list version | Should get the correct remote version | Failed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts |
-test get vaccine list remote | Retrieves the remote vaccine list | Should get the correct remote vaccine list | Failed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts
-test store vaccine list locally | Stores the vaccine list locally | Should store the vaccine list correctly | Passed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts
-test compare external PDFs | Compares external PDFs | Should get correct comparison result | Failed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts
-test get local PDF filenames | Retrieves local PDF filenames | Should return the local PDF filenames correctly | Failed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts
-test update local PDF filenames | Updates local PDF filenames with product ID, English filename, and French filename | Should update the PDF filenames correctly | Failed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts
-test get vaccine sheets in English | Retrieves vaccine sheets in English | Should return vaccine sheets in English | Passed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts
-test store vaccine list version locally | Stores the vaccine list version locally | Should store version correctly | Passed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts
-test get vaccine list version locally | Retrieves the local vaccine list version | Should get the correct local version | Passed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts
-test handle missing local vaccine list version | Handles missing local vaccine list version | Should handle missing local vaccine list version | Passed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts
-test download vaccine PDF | Downloads a vaccine PDF with product and format IDs | Should return the file URI | Failed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts
-test handle download vaccine PDF failure | Handles download vaccine PDF failure | Should handle download vaccine PDF failure | Failed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts
+
 
 
 
