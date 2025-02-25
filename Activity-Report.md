@@ -118,9 +118,12 @@ Test Lead: Udhav Walia
 | Unit Testing for iVaccineData file | Nan Shan | 1h | 1h |
 | Unit Testing for vaccineDataServe | Nan Shan | 3h | 5h |
 |  Integration testing | Nan Shan | 2h | working on it |
-
-
-
+| Made Test Plan | Udhav Walia | 45 mins | 40 mins | 
+|Discussion for Unit Testing with nan | Udhav Walia | 1h | 30 mins |
+|Pre-Post Conditions for vaccineController file, ivaccineData.ts , vaccineDataService.ts| Udhav Walia | 1.30 h |2h |
+|Changed Vaccine Controller File for tests to run | Udhav Walia | 45 mins | 1hr |
+|Created vaccineDataController.test.ts as a part of integration testing| Udhav Walia | 1.30 h | 1.30h|
+|Updated the test matrix | Udhav Walia| 15 mins| 15 mins| 
 
 
 
