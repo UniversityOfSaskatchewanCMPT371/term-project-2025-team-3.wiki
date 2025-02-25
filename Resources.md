@@ -12,6 +12,10 @@
 - [Expo SQLite](https://docs.expo.dev/versions/latest/sdk/sqlite/)
 - [Expo Filesystem](https://docs.expo.dev/versions/latest/sdk/filesystem/)
 
+### Documentation
+
+- [TypeDoc](https://typedoc.org/index.html)
+
 ## Typescript/Javascript
 
 - [Typescript Documentation](https://www.typescriptlang.org/docs/)
