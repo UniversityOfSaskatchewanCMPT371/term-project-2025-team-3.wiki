@@ -38,6 +38,208 @@
 | location is disabled, request permission succeeds and location returns an error | Verifies that when location is initially disabled, permission is later granted, but the location retrieval fails (throwing an error), the hook returns that error. | Validate proper error reporting when permission is granted but retrieval fails. | Passed  | Alex Friesen   | `hooks/__tests__/useLocation.test.ts`  |
 
 
+## Tests for [Feature] Retrieve and store clinic data #12
+
+### `ClinicData.storeClinics`
+| Test Name                 | Description                                                     | Purpose                                              | Status  | Written By    | File                                       |
+|---------------------------|-----------------------------------------------------------------|------------------------------------------------------|---------|--------------|--------------------------------------------|
+| test storeClinics success | Verifies that storing clinics does not throw an error and saves the timestamp. | Ensure correct storage and timestamp updating. | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+
+---
+
+### `ClinicData.getClinics`
+| Test Name                                  | Description                                                                 | Purpose                                                         | Status  | Written By    | File                                       |
+|--------------------------------------------|-----------------------------------------------------------------------------|-----------------------------------------------------------------|---------|--------------|--------------------------------------------|
+| test getClinics success                    | Returns a `ClinicArray` when data is available.                             | Validate successful retrieval of stored clinics.                | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+| test getClinics throws EmptyStorageError   | Throws `EmptyStorageError` if no clinic data is stored.                     | Ensure proper error handling when there is no local clinic data.| Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+
+---
+
+### `ClinicData.searchClinics`
+| Test Name                                      | Description                                                            | Purpose                                                     | Status  | Written By    | File                                       |
+|------------------------------------------------|------------------------------------------------------------------------|-------------------------------------------------------------|---------|--------------|--------------------------------------------|
+| test searchClinics returns valid matches (searchValue & column) | Returns matching clinics when valid search parameters are provided.    | Ensure proper SQL query and filtering based on column matching. | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+| test searchClinics returns valid matches (searchValue only)     | Returns matching clinics when only `searchValue` is provided.          | Validate search multiple text columns.           | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+| test searchClinics empty storage                                | Throws `EmptyStorageError` when there is no clinic data.               | Verify error handling in the absence of local data.          | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+| test searchClinics invalid column                               | Throws `InvalidArgumentError` if provided column is not valid.         | Ensure errors prevent invalid column params.  | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+
+---
+
+### `ClinicData.getTimeStamp`
+| Test Name                         | Description                                             | Purpose                                          | Status  | Written By    | File                                       |
+|-----------------------------------|---------------------------------------------------------|--------------------------------------------------|---------|--------------|--------------------------------------------|
+| test getTimeStamp success         | Returns a valid Date object when timestamp exists.     | Confirm successful retrieval of stored timestamp.| Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+| test getTimeStamp empty storage   | Throws `EmptyStorageError` when no timestamp is found. | Ensure error handling if timestamp is missing.   | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+
+---
+
+### `ClinicData.isValidTextColumn`
+| Test Name                      | Description                                  | Purpose                                     | Status  | Written By    | File                                       |
+|--------------------------------|----------------------------------------------|---------------------------------------------|---------|--------------|--------------------------------------------|
+| test isValidTextColumn true    | Returns true for a valid text column name.  | Verify function correctly identifies columns. | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+| test isValidTextColumn false   | Returns false for an invalid column name.   | Ensure invalid column names are rejected.  | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+
+---
+
+### `ClinicData.getTextColumns`
+| Test Name                            | Description                                            | Purpose                                     | Status  | Written By    | File                                       |
+|--------------------------------------|--------------------------------------------------------|---------------------------------------------|---------|--------------|--------------------------------------------|
+| test getTextColumns returns valid columns | Returns an array of valid text column names. | Ensure text-column parsing logic is correct. | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+
+---
+
+### `ClinicData.isStorageEmpty`
+| Test Name                                  | Description                                       | Purpose                                              | Status  | Written By    | File                                       |
+|--------------------------------------------|---------------------------------------------------|------------------------------------------------------|---------|--------------|--------------------------------------------|
+| test isStorageEmpty true (no rows)         | Returns true when no clinic rows exist.         | Confirm detection of empty db table.                 | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+| test isStorageEmpty true (no timestamp)    | Returns true when timestamp is missing.         | Validate missing timestamp means "storage empty".    | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+| test isStorageEmpty false                  | Returns false when db has rows and timestamp.   | Ensure it works when it is not empty.          | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+
+---
+
+### `ClinicData.emptyStorage`
+| Test Name                     | Description                               | Purpose                                           | Status  | Written By    | File                                       |
+|--------------------------------|-------------------------------------------|--------------------------------------------------|---------|--------------|--------------------------------------------|
+| test emptyStorage removes all data | Clears all clinic entries and timestamp. | Ensure database and timestamp are properly cleared. | Passed  | Alex Friesen | `services/__tests__/clinicDataServices.ts` |
+
+---
+
+## Hook Tests: `useClinicData`
+| Test Name                                      | Description                                                                                   | Purpose                                               | Status  | Written By    | File                                    |
+|------------------------------------------------|----------------------------------------------------------------------------------------------|-------------------------------------------------------|---------|--------------|-----------------------------------------|
+| test returns remote data if available         | Fetches remote data and updates local storage when empty.                                    | Validate successful remote retrieval.                | Passed  | Alex Friesen | `hooks/__tests__/clinicData.test.ts`    |
+| test fetch fails sets serverAccessFailed      | If fetch fails, sets `serverAccessFailed` to `true` and uses local data if available.        | Confirm it uses local data.                      | Passed  | Alex Friesen | `hooks/__tests__/clinicData.test.ts`    |
+| test fetch returns not ok sets serverAccessFailed | If response is not in the 200s, sets `serverAccessFailed` to `true`.                                | Ensure handling of non-OK status codes.              | Passed  | Alex Friesen | `hooks/__tests__/clinicData.test.ts`    |
+| test no URL provided skips fetching           | Does not fetch remote data if `url` is not provided.                                        | Verify skipping of unnecessary network requests.     | Passed  | Alex Friesen | `hooks/__tests__/clinicData.test.ts`    |
+| test searches with searchValue only           | Calls `searchClinics(searchValue)`.                                                         | Validate query execution.                    | Passed  | Alex Friesen | `hooks/__tests__/clinicData.test.ts`    |
+| test searches with searchValue and column     | Calls `searchClinics(searchValue, searchColumn)`.                                          | Verify searching with specific column filter.        | Passed  | Alex Friesen | `hooks/__tests__/clinicData.test.ts`    |
+| test calls getClinics if no search criteria   | Calls `getClinics` if no `searchValue` or `searchColumn`.                                  | Ensure default retrieval logic.                      | Passed  | Alex Friesen | `hooks/__tests__/clinicData.test.ts`    |
+| test handles error from clinicService         | If `getClinics` throws, sets `error`.                                                       | Confirm error handling in service failures.          | Passed  | Alex Friesen | `hooks/__tests__/clinicData.test.ts`    |
+| test stores remote if remote is more recent   | If fetched remote data is newer, calls `storeClinics`.                                     | Ensure local storage is updated only when needed.    | Passed  | Alex Friesen | `hooks/__tests__/clinicData.test.ts`    |
+| test skips storing remote if local is more recent | If local data is newer, does not store remote data.                                      | Validate that local data remains unchanged.          | Passed  | Alex Friesen | `hooks/__tests__/clinicData.test.ts`    |
+
+
+## `base-entity.test.ts`
+
+### `BaseEntity.verifyPrototype`
+| Test Name                                    | Description                                                 | Purpose                                                             | Status  | Written By    | File                                            |
+|----------------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------------|---------|--------------|-------------------------------------------------|
+| test with undefined _columns                 | Throws `InvalidEntityError` if `_columns` is undefined.     | Verify that entity definition fails without `_columns`.             | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| test with undefined _primaryKey              | Throws `InvalidEntityError` if `_primaryKey` is undefined.  | Validate that entity must define a primary key.                     | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| test with undefined _tableName               | Throws `InvalidEntityError` if `_tableName` is undefined.   | Confirm that an entity must specify a table name.                   | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| test with all columns defined                | Does not throw if `_columns`, `_primaryKey`, `_tableName` are valid. | Ensure `verifyPrototype` succeeds for a well-defined entity.        | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+
+---
+
+### `BaseEntity.save`
+| Test Name                                        | Description                                                                   | Purpose                                                           | Status  | Written By    | File                                            |
+|--------------------------------------------------|-------------------------------------------------------------------------------|-------------------------------------------------------------------|---------|--------------|-------------------------------------------------|
+| test insert with string column                   | Inserts a record with a string column and auto-increments primary key if needed. | Validate correct `INSERT` logic for string fields.                | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| test insert with list column                     | Inserts a record with an array/list column (serialized as JSON).               | Confirm list columns are handled and stored properly.            | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| test insert with user defined primary key        | Inserts a record when the primary key is explicitly set by the user.           | Verify correct handling of custom primary keys.                   | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| test update of existing record                   | Updates an existing record if a matching primary key already exists in db.     | Ensure `UPDATE` logic is triggered when recordExists = 1.         | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| test saving entity with non-nullable column undefined | Throws `InvalidEntityError` if a required field is `undefined`.  | Validate enforcement of non nullable constraints.                 | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+
+---
+
+### `BaseEntity.convertToObj`
+| Test Name                                                                | Description                                                                             | Purpose                                                     | Status  | Written By    | File                                            |
+|--------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|-------------------------------------------------------------|---------|--------------|-------------------------------------------------|
+| test with simple object                                                 | Converts a basic query result into entity instances.                                    | Confirm basic mapping from raw db rows to objects.          | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should throw an error if queryResult does not match structure           | Throws `InvalidEntityError` if columns in db row do not match expected properties.       | Validate structural requirements for conversion.            | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| stores arrays correctly                                                 | Correctly converts json array columns into arrays.                                   | Confirm that list columns are built properly.       | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should return an empty array if queryResult is empty                    | Returns `[]` when no rows are retrieved.                                                | Ensure graceful handling of empty query results.            | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should handle multiple rows correctly                                   | Properly maps all returned rows into an array of entity instances.                      | Confirm that multiple rows are mapped into multiple objects.| Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+
+---
+
+### `BaseEntity.find`
+| Test Name              | Description                                                                                    | Purpose                                                           | Status  | Written By    | File                                            |
+|------------------------|------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|---------|--------------|-------------------------------------------------|
+| test with list column  | Retrieves rows containing arrays (stored as json strings) and converts them to arrays.         | Ensure arrays are converted.                                   | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| test with string column| Retrieves rows containing string columns.                                                      | Validate string fields are mapped correctly.                      | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| test with number columns | Retrieves rows containing number columns.                                                   | Confirm number fields are mapped correctly.                      | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| test with nullable columns | Retrieves rows containing nullable columns.                                                | Verify handling of `null` and non-null fields.            | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| test with empty result   | Returns an empty array when there are no matching rows in db.                                 | Ensure it handles zero matching records correctly.               | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+
+---
+
+### `BaseEntity.queryObjs`
+| Test Name                                                                   | Description                                                                     | Purpose                                                       | Status  | Written By    | File                                            |
+|-----------------------------------------------------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------------|---------|--------------|-------------------------------------------------|
+| should replace $table and return entity objects                             | Replaces `$table` in the query with the actual table name and returns objects.  | Validate $table replacement and object conversion.      | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should return an empty array if no rows match                               | Returns an empty array when the query has no rows.                      | Check that an empty result returns an empty array.         | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should pass multiple parameters correctly                                   | Passes all parameters to the query and returns matching records.               | Confirm correct replacement of multiple query parameters.         | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should throw InvalidEntityError if prototype is missing a table name        | Throws if `_tableName` is undefined.                                           | Ensure an entity cannot query without a table name.   | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+
+---
+
+### `BaseEntity.query`
+| Test Name                                                      | Description                                                                      | Purpose                                                      | Status  | Written By    | File                                            |
+|----------------------------------------------------------------|----------------------------------------------------------------------------------|--------------------------------------------------------------|---------|--------------|-------------------------------------------------|
+| should replace $table and return result from the database      | Replaces `$table` and returns raw db rows.               | Validate dynamic table substitution for raw queries.         | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should handle no matching rows and return an empty array       | Returns `[]` if no records match.                                                | Confirm empty results do not cause errors.                   | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should pass multiple parameters and return data                | Passes all parameters to the query and returns matching records.                | Verify proper parameter replacement.                        | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should throw InvalidEntityError if prototype is not complete   | Throws if `_tableName` is undefined.                                            | Ensure an entity cannot query without a table name.             | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+
+---
+
+### `BaseEntity.count`
+| Test Name                                                 | Description                                                          | Purpose                                                      | Status  | Written By    | File                                            |
+|-----------------------------------------------------------|----------------------------------------------------------------------|--------------------------------------------------------------|---------|--------------|-------------------------------------------------|
+| should return the correct count when the table has records| Returns the number of records in the table if any.                   | Validate that `COUNT(*)` queries work.                       | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should return 0 when the table is empty                   | Returns 0 if there are no records.                                  | Ensure `COUNT(*)` = 0 for empty tables.                      | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should throw InvalidEntityError if the prototype is not defined | Throws if `_tableName` is undefined.                                | Confirm table name is required to count rows.                | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+
+---
+
+### `BaseEntity.clear`
+| Test Name                                  | Description                                                  | Purpose                                          | Status  | Written By    | File                                            |
+|--------------------------------------------|--------------------------------------------------------------|--------------------------------------------------|---------|--------------|-------------------------------------------------|
+| should delete all records from the table   | Uses `DELETE FROM <table>` to remove all rows.            | Validate that the table is cleared as requested. | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should throw an error if _tableName is undefined | Throws `InvalidEntityError` if `_tableName` is missing.      | Confirm that incomplete entities return descriptive errors.    | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+
+---
+
+### `BaseEntity.getColumns`
+| Test Name                                         | Description                                                               | Purpose                                                       | Status  | Written By    | File                                            |
+|---------------------------------------------------|---------------------------------------------------------------------------|---------------------------------------------------------------|---------|--------------|-------------------------------------------------|
+| should return a list of column names              | Returns an array reflecting the entity’s `_columns` definition.           | Ensure entity column metadata is accessible.                  | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should return an empty array when there are no columns | Returns `[]` if `_columns` is empty.                                     | Validate that an entity can have no columns.       | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+| should throw InvalidEntityError if the prototype is not defined | Throws if `_tableName` or `_columns` is undefined.                       | Confirm valid entity definition is required.                  | Passed  | Alex Friesen | `myorm/__tests__/base-entity.test.ts`          |
+
+---
+
+## `decorators.test.ts`
+
+### `@Entity`
+| Test Name                                              | Description                                                                            | Purpose                                                                  | Status  | Written By    | File                                        |
+|--------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------|---------|--------------|---------------------------------------------|
+| Test with one primary column                           | Creates table with single primary column using `AUTOINCREMENT`.                        | Validate entity definition with one primary field.                 | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+| Test with primary column and other columns             | Creates table with primary column plus additional text/list columns.                  | Ensure multiple columns are generated correctly.                         | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+| Test with no columns defined                           | Throws `InvalidEntityError` if no columns exist.                                       | Validate that at least one column (a primary key) is required.           | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+| Test with multiple primary keys defined                | Throws `InvalidEntityError` if more than one primary key is flagged.                   | Ensure only one primary column can exist.                                | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+| Test immutable entity with different fields (should drop table) | Drops the existing table if the schema has changed (fields differ) under `immutable`.  | Confirm schema change triggers table recreation in immutable mode.     | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+| Test immutable entity with matching fields (should not drop table) | Skips dropping table if the schema matches exactly in `immutable` mode.               | Verify unchanged schema remains intact.                                  | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+
+---
+
+### `@Column`, `@PrimaryGeneratedColumn`, and `@List`
+| Test Name                                         | Description                                                                         | Purpose                                                           | Status  | Written By    | File                                        |
+|---------------------------------------------------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------|---------|--------------|---------------------------------------------|
+| test with text column                              | Defines a `TEXT` column using `@Column({ tsType: String })`.                          | Validate text column metadata is registered.                      | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+| throws error when neither tsType nor type is provided | Throws `InvalidEntityError` if `@Column` lacks a type specification.                | Ensure columns must have an explicit type.                        | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+| test with primary column                           | Declares a column as primary when `isPrimary = true`.                               | Confirm a primary key can be identified via `@Column`.            | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+| test with @PrimaryGeneratedColumn                  | Automatically sets `INTEGER PRIMARY KEY AUTOINCREMENT`.                             | Verify special decorator for auto-increment primary keys.         | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+| test with list column                              | Declares a column as a list (JSON-serialized) when `isList = true`.                 | Confirm array columns are recognized and stored as json.          | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+| test with @List                                    | Similar to `@Column({ isList: true })`, sets a column to store an array using json.    | Validate convenience decorator for lists.                         | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+| test with nullable column                          | Allows `NULL` in column definitions when `isNullable = true`.                       | Ensure optional/nullable columns are properly declared.           | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+| test with custom name                              | Uses a custom column name in db by specifying `name: "custom_id"`.                  | Confirm custom naming works for db columns.                       | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
+
+
+
+
+
 ## System tests
 
 ### Tests for ____
