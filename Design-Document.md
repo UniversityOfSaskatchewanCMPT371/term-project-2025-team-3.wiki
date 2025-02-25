@@ -76,8 +76,11 @@ The application logic and UI will be built using 5 primary class types: services
 
 **Controllers** will import the services and act as a bridge between the data and hooks. A controller's main function is to apply the business logic to the data, leveraging the functions exposed within the service or interact with the hooks allowing for modified data to be passed to the UI. This might include comparing data gotten from two service functions or calling an API endpoint, modifying the received data and then inserting it into the local database. It also might involve taking a user action from a hook and applying the intended logic or data to that action.
 
-**Hooks**
+**Hooks** these will provide links between the controllers and components, allowing for the components to access logic and data. This could be in the form of a `useEffect` function or a `useState`. Hooks implement code friendly to the react components and can also implement dynamic creations of components.
 
+**Interfaces** are akin to contracts, they allow for code to be written on either side and implementations to be updated without breaking other code. These are vital for making it more modular and informing other developers of the planned parameters and return values.
+
+**Component** is something that will be visible within the UI, these are the front facing portions created from HTML style attributes. These will utilize the hooks to send and retrieve data from the user. 
 
 ### Comparison Tables
 
