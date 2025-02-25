@@ -116,7 +116,7 @@ Test Lead: Udhav Walia
 | Meetings with special persons | Trushank | 2hr | 1.5hr|
 | Updated test document | Nan Shan | 1h | 1h |
 | Unit Testing for iVaccineData file | Nan Shan | 1h | 1h |
-| Unit Testing for vaccineDataServe | Nan Shan | 3h | 5h |
+| Unit Testing for vaccineDataServe | Nan Shan | 3h | 4h |
 | Made Test Plan | Udhav Walia | 45 mins | 40 mins | 
 |Discussion for Unit Testing with nan | Udhav Walia | 1h | 30 mins |
 |Pre-Post Conditions for vaccineController file, ivaccineData.ts , vaccineDataService.ts| Udhav Walia | 1.30 h |2h |
