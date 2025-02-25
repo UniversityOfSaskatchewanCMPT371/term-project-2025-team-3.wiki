@@ -244,7 +244,19 @@
 | test with nullable column                          | Allows `NULL` in column definitions when `isNullable = true`.                       | Ensure optional/nullable columns are properly declared.           | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
 | test with custom name                              | Uses a custom column name in db by specifying `name: "custom_id"`.                  | Confirm custom naming works for db columns.                       | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        |
 
+-----
 
+
+### `iVaccineData`
+Test Name	Description	Purpose	Status	Written By	File
+downloadVaccinePDF	Verifies the method that downloads a vaccine PDF.	Should download a vaccine PDF	Passed	Nan Shan	interface/__tests__/iVaccineData.test.ts
+compareExternalPDFs	Verifies the method that compares external PDFs.	Should compare external PDFs	Passed	Nan Shan	interface/__tests__/iVaccineData.test.ts
+updateLocalPDFFilenames	Verifies the method that updates local PDF filenames.	Should update local PDF filenames	Passed	Nan Shan	interface/__tests__/iVaccineData.test.ts
+storeVaccineListLocal	Verifies the method that stores the vaccine list locally.	Should store vaccine list locally	Passed	Nan Shan	interface/__tests__/iVaccineData.test.ts
+storeVaccineListVersionLocal	Verifies the method that stores the vaccine list version locally.	Should store vaccine list version locally	Passed	Nan Shan	interface/__tests__/iVaccineData.test.ts
+getVaccineListVersionLocal	Verifies the method that fetches the local version of the vaccine list.	Should get the local version of the vaccine list	Passed	Nan Shan	interface/__tests__/iVaccineData.test.ts
+getVaccineListRemote	Verifies the method that fetches the vaccine list from remote.	Should get the vaccine list from remote	Passed	Nan Shan	interface/__tests__/iVaccineData.test.ts
+vaccineQuery	Verifies the method that queries vaccines.	Should query vaccines	Passed	Nan Shan	interface/__tests__/iVaccineData.test.ts
 
 
 
