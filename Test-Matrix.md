@@ -5,8 +5,8 @@
 ## Table of Contents
 
 - [Unit Tests](#unit-tests)
-    *  [[Feature] Location Data #14](#tests-for-[feature]-location-data-#14)
-    *  [[Feature] Retrieve and store clinic data #12](#tests-for-[feature]-retrieve-and-store-clinic-data-#12)
+    *  [[Feature] Location Data #14](#tests-for-%5Bfeature%5D-location-data-%2314)
+    *  [[Feature] Retrieve and store clinic data #12](#tests-for-%5Bfeature%5D-retrieve-and-store-clinic-data-%2312)
 
 
 
