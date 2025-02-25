@@ -268,9 +268,13 @@
 
 | Test Name                   | Description                                                                 | Purpose                                                        | Status  | Written By | File                 |
 |-----------------------------|-----------------------------------------------------------------------------|----------------------------------------------------------------|---------|------------|----------------------|
-
 | test get remote vaccine list version | Retrieves the remote vaccine list version | Should get the correct remote version | Failed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts |
+| test get vaccine list remote | Retrieves the remote vaccine list | Should get the correct remote vaccine list | Failed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts |
 
+
+
+
+---
 
 
 
