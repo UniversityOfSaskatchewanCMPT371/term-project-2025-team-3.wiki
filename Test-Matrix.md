@@ -247,6 +247,14 @@
 -----
 
 
+#### Location.getLocation
+| Test Name                   | Description                                                                 | Purpose                                                        | Status  | Written By | File                 |
+|-----------------------------|-----------------------------------------------------------------------------|----------------------------------------------------------------|---------|------------|----------------------|
+| test getLocation success    | Returns user’s coordinates when a valid last known location is available.   | Validate retrieval of location data.                           | Passed  | Alex Friesen | `services/__tests__/LocationData.test.ts` |
+| test getLocation failure    | Throws a `LocationAccessError` when last known location is unavailable.             | Ensure proper error handling when location data is inaccessible. | Passed  | Alex Friesen | `services/__tests__/LocationData.test.ts` |
+
+
+
 
 
 
