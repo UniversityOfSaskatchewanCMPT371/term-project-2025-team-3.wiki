@@ -110,7 +110,7 @@ Test Lead: Udhav Walia
 | Redesigned homepage, new subpages | Conner Hnatiuk | 3h | 3h |
 | [Feature] Cross Page Header #16 | Conner Hnatiuk | 1h | 1.5h |
 | [Feature] Retrieve and store Vaccine PDFs and info #25 (Partial) | Conner Hnatiuk | 6h | 8h |
-
+| Organizing Documents | Trushank | 5h | 6h |
 
 
 
