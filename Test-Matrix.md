@@ -250,12 +250,12 @@
 
 
 
-## System tests
+## Integration tests
 
-### Tests for ____
+### Tests for vaccineDataController.test.ts
 | Test Name             | Description                                                            | Purpose                                                | Status  | Written By | File                 |
 |-----------------------|------------------------------------------------------------------------|--------------------------------------------------------|---------|------------|----------------------|
-| Data 2   | Data 3   | Data 1   | Data 1   | Data 1   | Data 1   |
+| should return true if vaccine list is updated |    | Data 1   | Data 1   | Data 1   | Data 1   |
 | Data 5   | Data 6   | Data 4   | Data 4   | Data 4   | Data 1   |
 | Data 8   | Data 9   | Data 7   | Data 7   | Data 7   | Data 1   |
 
