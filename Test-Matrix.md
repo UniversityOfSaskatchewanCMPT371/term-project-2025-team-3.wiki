@@ -247,7 +247,8 @@
 -----
 
 
-#### Location.getLocation
+#### iVaccineData.ts
+
 | Test Name                   | Description                                                                 | Purpose                                                        | Status  | Written By | File                 |
 |-----------------------------|-----------------------------------------------------------------------------|----------------------------------------------------------------|---------|------------|----------------------|
 | downloadVaccinePDF	| Verifies the method that downloads a vaccine PDF.	| Should download a vaccine PDF	| Passed	| Nan Shan	| interface/__tests__/iVaccineData.test.ts |
