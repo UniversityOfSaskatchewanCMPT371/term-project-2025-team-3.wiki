@@ -114,6 +114,13 @@ Test Lead: Udhav Walia
 | Organizing Documents | Trushank | 5h | 6h |
 | Team Organization | Trushank | 1hr | 1.5hr |
 | Meetings with special persons | Trushank | 2hr | 1.5hr|
+| Updated test document | Nan Shan | 1h | 1h |
+| Unit Testing for iVaccineData file | Nan Shan | 1h | 1h |
+| Unit Testing for vaccineDataServe | Nan Shan | 3h | 5h |
+|  Integration testing | Nan Shan | 2h | working on it |
+
+
+
 
 
 
