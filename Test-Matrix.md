@@ -298,9 +298,9 @@
 ### Tests for vaccineDataController.test.ts
 | Test Name             | Description                                                            | Purpose                                                | Status  | Written By | File                 |
 |-----------------------|------------------------------------------------------------------------|--------------------------------------------------------|---------|------------|----------------------|
-| should return true if vaccine list is updated | checks if the vaccine list is updated successfully or not | should return true to ensure the vaccine list is updated correctly after getting the data and updating the list of vaccines | Failed | Udhav Walia | controllers/__tests_/vaccineDatacontroller.test.ts |
-| Should handle errors in the updateVaccines   |   | Data 4   | Data 4   | Data 4   | Data 1   |
-| Data 8   | Data 9   | Data 7   | Data 7   | Data 7   | Data 1   |
+| should return true if vaccine list is updated | checks if the vaccine list is updated successfully or not(also checks if vaccineListUpToDate and updateVaccineList functions are called) | should return true to ensure the vaccine list is updated correctly after getting the data and updating the list of vaccines | Failed | Udhav Walia | controllers/__tests_/vaccineDatacontroller.test.ts |
+| Should handle errors in the updateVaccines   | To check if the error was logged correctly in logger.error | The error is logged and the method returns true  | Passed | Udhav Walia  | controllers/__tests__/vaccineDataController.test.ts |
+| Should check if vaccine list is up to date | Checks if the vaccineListUpToDate works correctly | Should return false as both the versions are different and list is not up to date | Passed | Udhav Walia | controllers/__tests__/vaccineDataController.test.ts |
 
 
 
