@@ -57,7 +57,7 @@ Testing Vaccine-info.txx file – Testing the vaccine-info.txx file requires add
    - Testing interactions with in the backend components - services, databases.
    - Testing multiple functions at a time and ensuring they work and execute correctly.
 
-**Test Cases and Test Scripts**:
+**Test Matrix**:
    - Detailed test cases and scripts for the functions that defines the inputs, actions and expected results.
 
 **Test Reports**:
