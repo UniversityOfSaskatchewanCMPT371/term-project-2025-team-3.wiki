@@ -46,7 +46,7 @@ For this deliverable we decided to not switch any major lead roles. One of the c
 
 **Developer:** Nan Shan, Alex Friesen 
 
-**Tester:** Marziyeh Sangani, Collin Retzlaff
+**Tester:** Marziyeh Sangani, Alex Friesen (For ORM)
 
 Conner and Alex and Marziyeh also helped with the testing of their functions.
 
