@@ -126,3 +126,20 @@ Test Lead: Udhav Walia
 
 
 
+
+# Deliverable 3
+
+Risk Manager/Developer: Alex Friesen
+1. Made search bar: est time: 1h30m, time: 3h
+
+
+Developer: Marziyeh Hassani Sangani
+
+Developer Lead: Conner Hnatiuk
+ 
+Project Manager: Trushank Lakdawala
+ 
+Tester: Nan Shan
+
+Test Lead: Udhav Walia
+
