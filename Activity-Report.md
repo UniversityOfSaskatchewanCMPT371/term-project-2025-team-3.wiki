@@ -130,7 +130,7 @@ Test Lead: Udhav Walia
 # Deliverable 3
 
 Risk Manager/Developer: Alex Friesen
-1. Made search bar: est time: 1h30m, time: 3h
+1. [Feature] Search Bar #24: est time: 1h30m, time: 3h
 
 
 Developer: Marziyeh Hassani Sangani
