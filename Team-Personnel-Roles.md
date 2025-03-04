@@ -50,3 +50,15 @@ For this deliverable we decided to not switch any major lead roles. One of the c
 
 Conner and Alex and Marziyeh also helped with the testing of their functions.
 
+# Deliverable 3
+For this deliverable we lost our buildmaster. This caused our team to go down to 6 members and to deal with that loss we have shaken up our team roles quite a bit. Firstly we have designated the building role amongst our team but will mostly fall upon the Developer Lead, the Test Lead, and Project Manager. Secondly with this loss of a team member bringing our total developers down to 5, so to counteract this we decided to make our developers testers as well. Lastly with this change we are not switching our lead roles as they will stay the same.
+
+**Project Manager:** Trushank Lakdawala
+
+**Lead Developer:** Conner Hnatiuk
+
+**Lead Tester:** Udhav Walia
+
+**Build Master:** Conner Hnatiuk, Udhav Walia, Trushank Lakdawala
+
+**Developer/Tester** Marziyeh Sangani, Alex Friesen, Nan Shan
