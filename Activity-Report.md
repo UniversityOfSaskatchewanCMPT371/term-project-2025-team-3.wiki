@@ -131,11 +131,12 @@ Test Lead: Udhav Walia
 
 Risk Manager/Developer: Alex Friesen
 1. [Feature] Search Bar #24: est time: 1h30m, time: 3h
-
+2. Planning / knowledge sharing: time: 30m
 
 Developer: Marziyeh Hassani Sangani
 
 Developer Lead: Conner Hnatiuk
+1. Planning / knowledge sharing: time: 30m
  
 Project Manager: Trushank Lakdawala
  
