@@ -3,10 +3,22 @@
 # Deliverable 2
 
 ## Table of Contents
-
 - [Unit Tests](#unit-tests)
-    *  [[Feature] Location Data #14](#tests-for-feature-location-data-14)
-    *  [[Feature] Retrieve and store clinic data #12](#tests-for-feature-retrieve-and-store-clinic-data-12)
+  - [[Feature] Location Data #14](#tests-for-feature-location-data-14)
+  - [[Feature] Retrieve and store clinic data #12](#tests-for-feature-retrieve-and-store-clinic-data-12)
+  - [[Feature] Search Bar #24](#unit-tests-for-feature-search-bar-24)
+  - [myorm Decorators Tests](#myorm-decorators-tests)
+  - [myorm Base-Entity Tests](#myorm-base-entity-tests)
+  - [iVaccineData Tests](#ivaccinedata-tests)
+  - [vaccineDataServiceAddition Tests](#vaccinedataserviceaddition-tests)
+- [Integration Tests](#integration-tests)
+  - [vaccineDataController Tests](#vaccinedatacontroller-tests)
+- [Smoke/System Tests](#smokesystem-tests)
+  - [Smoke Test: Clinic Info](#smoke-test-clinic-info)
+  - [Smoke Test: Home](#smoke-test-home)
+  - [Smoke Test: Vaccine Info](#smoke-test-vaccine-info)
+- [System Tests](#system-tests)
+  - [System Test: Search Clinics](#system-test-search-clinics)
 
 
 
@@ -244,6 +256,20 @@
 | test with nullable column                          | Allows `NULL` in column definitions when `isNullable = true`.                       | Ensure optional/nullable columns are properly declared.           | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        | Alex Friesen   | 2025-03-04       |
 | test with custom name                              | Uses a custom column name in db by specifying `name: "custom_id"`.                  | Confirm custom naming works for db columns.                       | Passed  | Alex Friesen | `myorm/__tests__/decorators.test.ts`        | Alex Friesen   | 2025-03-04       |
 
+
+-----
+
+### Unit Tests for [Feature] Search Bar #24
+
+| Test Name                              | Description                                                                                                  | Purpose                                                    | Status  | Written By   | File                                      | Tested By     | Time         |
+|----------------------------------------|--------------------------------------------------------------------------------------------------------------|------------------------------------------------------------|---------|--------------|-------------------------------------------|---------------|--------------|
+| renders placeholder                    | Renders the SearchBar component and checks for the placeholder text "Custom".                              | Confirm that the component displays the correct placeholder. | Failed  | Alex Friesen | components/__tests__/search-bar.test.tsx  | Alex Friesen  | 2025-03-04   |
+| calls onChangeText when text changes   | Simulates a text change event and verifies that onChangeText is called with the correct value "Hello".         | Verify that the onChangeText callback is invoked correctly.  | Failed  | Alex Friesen | components/__tests__/search-bar.test.tsx  | Alex Friesen  | 2025-03-04   |
+| calls onSubmitEditing with current text | Simulates submitting the SearchBar input and checks that onSubmitEditing is called with "SubmitTest".         | Confirm that onSubmitEditing receives the correct text.     | Failed  | Alex Friesen | components/__tests__/search-bar.test.tsx  | Alex Friesen  | 2025-03-04   |
+| usesc value                            | Checks that the SearchBar component correctly displays the provided value "ProvidedValue".                   | Verify that the component properly uses the given value.    | Failed  | Alex Friesen | components/__tests__/search-bar.test.tsx  | Alex Friesen  | 2025-03-04   |
+
+
+
 -----
 
 
@@ -302,6 +328,20 @@
 | Should handle errors in the updateVaccines   | To check if the error was logged correctly in logger.error | The error is logged and the method returns true  | Passed | Udhav Walia  | controllers/__tests__/vaccineDataController.test.ts |
 | Should check if vaccine list is up to date | Checks if the vaccineListUpToDate works correctly | Should return false as both the versions are different and list is not up to date | Passed | Udhav Walia | controllers/__tests__/vaccineDataController.test.ts |
 
+---
+### Smoke/System Tests
+
+| Test Name                | Description                                                                                                   | Purpose                                                      | Status  | Written By   | File                                      | Tested By     | Time         |
+|--------------------------|---------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------|---------|--------------|-------------------------------------------|---------------|--------------|
+| Smoke Test: Clinic Info  | Launches the app, taps on "Clinic Information", and asserts that an element matching "(?i).*clinic.*" is visible. | Verify the Clinic Information screen is accessible and displays correct info. | Passed  | Alex Friesen | maestro/smoke-tests/clinic-info.yaml      | Alex Friesen  | 2025-03-04   |
+| Smoke Test: Home         | Launches the app and asserts that "Clinic Information" and "Vaccine Info" are visible.                         | Verify that the home screen displays Clinic Information and Vaccine Info.      | Passed  | Alex Friesen | maestro/smoke-tests/home.yaml             | Alex Friesen  | 2025-03-04   |
+| Smoke Test: Vaccine Info | Launches the app, taps on "Vaccine Info", and asserts that an element matching "(?i).*flu.*" is visible.          | Verify the Vaccine Info screen is accessible and displays flu information.      | Passed  | Alex Friesen | maestro/smoke-tests/vaccine-info.yaml       | Alex Friesen  | 2025-03-04   |
+
+### System Tests
+
+| Test Name                  | Description                                                                                                                    | Purpose                                                      | Status  | Written By   | File                                     | Tested By     | Time         |
+|----------------------------|--------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------|---------|--------------|------------------------------------------|---------------|--------------|
+| System Test: Search Clinics | Launches the app, navigates to Clinic Information, initiates a search for "Swift Current", and verifies the search result is visible. | Verify that the search functionality works correctly for clinics. | Passed  | Alex Friesen | maestro/search-clinics.yaml              | Alex Friesen  | 2025-03-04   |
 
 
 
