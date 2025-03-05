@@ -133,7 +133,7 @@ Risk Manager/Developer: Alex Friesen
 1. [Feature] Search Bar #24: est time: 1h30m, time: 3h
 2. Planning / knowledge sharing: time: 30m
 3. [Feature] Clinic List Page #9 est time: 8h, time 7h
-4. [actions] smoke test #55 est time: 1h30m, time 2h
+4. [actions] smoke test #55 est time: 1h, time 2h
 
 Developer: Marziyeh Hassani Sangani
 
