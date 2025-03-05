@@ -111,8 +111,8 @@ Contingency plan:
 If the app is not working on IOS we can delegate the task of fixing it to people with the hardware to test it.
 
   
-### 10. Changing stakeholder requirements: Severity: medium, Probability: medium   
-This is always a possibility.
+### 10. Changing stakeholder requirements: Severity: medium, Probability: low  
+This is always a possibility. It is more likely that the changing requirements will make our job easier not harder.
   
 Mitigation Plan:  
 Do our best to gain a full understanding of the stakeholders' plans at the beginning.
