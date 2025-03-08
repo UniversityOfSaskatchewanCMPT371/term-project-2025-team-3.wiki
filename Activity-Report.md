@@ -88,7 +88,7 @@ Developer: Marziyeh Hassani Sangani
 
 
 Developer Lead: Conner Hnatiuk
- 
+
 Project Manager: Trushank Lakdawala
  
 Tester: Nan Shan
@@ -138,11 +138,29 @@ Risk Manager/Developer: Alex Friesen
 Developer: Marziyeh Hassani Sangani
 
 Developer Lead: Conner Hnatiuk
-1. Planning / knowledge sharing: time: 30m
- 
+1. Knowledge Sharing w/ Alex est time: 30min, time: 1h
+2. [Feature] Vaccine list page est time: 2h, time: 3h
+3. Creating Github issues time: 2h
+4. [Feature] Retrieve and store vaccine info time: 4h
+5. [Refactor] Home page restyling est time: 1h, time: 3h
+6. Refactored the vaccine controller and services for better testing time: 2h
+7. Vaccine data hooks for querying est time: 3h, time: 5h
+
 Project Manager: Trushank Lakdawala
  
 Tester: Nan Shan
 
 Test Lead: Udhav Walia
+
+| Task | Person Responsible | Estimated Time | Actual Time | Notes |
+|------|--------------------|---------------|------------|---------|
+| Planning/Knowledge Sharing w/ Conner | Alex Friesen | 30min | 1h |
+| Planning/Knowledge Sharing w/ Alex | Conner Hnatiuk | 30min | 1h |
+| [Feature] Vaccine list page | Conner Hnatiuk | 2h | 3h |
+| Creating Github issues | Conner Hnatiuk | 2h | 2h |
+| [Feature] Retrieve and store vaccine info | Conner Hnatiuk | 4h | 4h |
+| [Refactor] Home page restyling | Conner Hnatiuk | 1h | 3h |
+| Refactored the vaccine controller and services for better testing | Conner Hnatiuk | 2h | 2h |
+| Vaccine data hooks for querying | Conner Hnatiuk | 3h | 5h |
+| Writing test for vaccineController | Conner Hnatiuk | 1h | 2h |
 
