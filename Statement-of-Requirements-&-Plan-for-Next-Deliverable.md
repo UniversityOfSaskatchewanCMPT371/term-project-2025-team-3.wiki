@@ -68,3 +68,13 @@ The testers and testing team have done an excellent job of drastically improving
 5. Improve Testing overall 
    - Create more testing for database intregation 
    - More UI testing
+
+## Deliverable 3
+
+### Requirements for the System
+For this deliverable it was imperative that we had created our UI Pages for the clinic information and vaccine information. Since we had all of our data scraping accumulated and Alex's ORM created we are free to create our UI systems. We met with our stakeholder once to show her the designs and she was enthusiastic about the results. Although she gave us some improvements on colours and cleaning up on design elements such as where to put certain design aspects on the respected pages. 
+
+With such a short deadline from ID2 to ID3 we kept our scope for this deliverable short to allow team members to have time to do other courses. 
+
+### Current System State 
+We have created our Clinic information page and it is ready to show to our stakeholder. Although we are having some troubles finding correct information, we are just putting in the information we have for the time being. 
