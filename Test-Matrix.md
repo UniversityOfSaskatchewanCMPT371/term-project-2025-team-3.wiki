@@ -11,6 +11,7 @@
   - [myorm Base-Entity Tests](#myorm-base-entity-tests)
   - [iVaccineData Tests](#ivaccinedata-tests)
   - [vaccineDataServiceAddition Tests](#vaccinedataserviceaddition-tests)
+  - [vaccineDataController Tests](#vaccineDataController.ts)
 - [Integration Tests](#integration-tests)
   - [vaccineDataController Tests](#vaccinedatacontroller-tests)
 - [Smoke/System Tests](#smokesystem-tests)
@@ -308,8 +309,24 @@
 | test handle download vaccine PDF failure | Handles download vaccine PDF failure | Should handle download vaccine PDF failure | Failed | Nan Shan | services/__tests__/vaccineDataServiceAddition.test.ts |
 
 
+## `vaccineDataController.ts`
 
+#### `VaccineDataController.updateVaccines()`
+| Test Name             | Description                                                            | Purpose                                                | Status  | Written By | File                 | Tested By     | Time                      |
+|-----------------------|------------------------------------------------------------------------|--------------------------------------------------------|---------|------------|----------------------|----------------|---------------------------|
+| should update 1 vaccine successfully  | Updates a single vaccine pdf, expects it to be successful.   | Ensure a single vaccine updates correctly                       | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts` | Conner Hnatiuk   | 2025-03-08       |
+| should update 10 vaccines successful  | Updates a 10 vaccine pdfs, expects it to be successful.   | Ensure multiple vaccines update correctly                       | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts` | Conner Hnatiuk   | 2025-03-08       |
+| should fail to update 10 vaccines gracefully  | Fails to update 10 tests   | Ensure multiple vaccines can fail gracefully                    | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts` | Conner Hnatiuk   | 2025-03-08       |
+| should fail to update 5 vaccines gracefully and succeed updating 5 vaccines  | Updates 5 vaccines and fails 5 update   | Ensure that multiple can fail while still allowing for others to succeed                   | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts` | Conner Hnatiuk   | 2025-03-08       |
+| Should fail to update 1 vaccine and fail gracefully  | Failes to update 1 vaccine   | Ensures the update fails gracefully and doesn't crash                  | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts` | Conner Hnatiuk   | 2025-03-08       |
+| Should fail to update the second PDF but update the first one successfully  | Ones vaccines updates but the second one doesn't   | Ensures that one updates even though another fails                  | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts` | Conner Hnatiuk   | 2025-03-08       |
 
+#### `VaccineDataController.vaccineListUpToDate()`
+| Test Name             | Description                                                            | Purpose                                                | Status  | Written By | File                 | Tested By     | Time                      |
+|-----------------------|------------------------------------------------------------------------|--------------------------------------------------------|---------|------------|----------------------|----------------|---------------------------|
+| should return false indicating vaccine list out of date  | Checks what happens as the local version is out of date   | Ensures that false is recieved when local version is out of date                 | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts` | Conner Hnatiuk   | 2025-03-08       |
+| should return true indicating vaccine list is up to date  | Checks what happens as the local version is up to date  | Ensures that true is recieved when local version is up to date                 | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts` | Conner Hnatiuk   | 2025-03-08       |
+| should throw error, the remote version number is less than local  | Checks what happens as the local version is newer than the remote | Ensures that an error is thrown when a local is newer than remote, should not be the case                 | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts` | Conner Hnatiuk   | 2025-03-08       |
 ---
 
 
@@ -321,7 +338,7 @@
 
 ## Integration tests
 
-### Tests for vaccineDataController.test.ts
+### Tests for vaccineDataController.test.ts (deprecated due to implementation changes)
 | Test Name             | Description                                                            | Purpose                                                | Status  | Written By | File                 |
 |-----------------------|------------------------------------------------------------------------|--------------------------------------------------------|---------|------------|----------------------|
 | should return true if vaccine list is updated | checks if the vaccine list is updated successfully or not(also checks if vaccineListUpToDate and updateVaccineList functions are called) | should return true to ensure the vaccine list is updated correctly after getting the data and updating the list of vaccines | Failed | Udhav Walia | controllers/__tests_/vaccineDatacontroller.test.ts |
