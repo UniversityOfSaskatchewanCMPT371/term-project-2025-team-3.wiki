@@ -134,6 +134,7 @@ Risk Manager/Developer: Alex Friesen
 2. Planning / knowledge sharing: time: 30m
 3. [Feature] Clinic List Page #9 est time: 8h, time 7h
 4. [actions] smoke test #55 est time: 1h, time 2h
+5. Created test matrix time: 30m
 
 Developer: Marziyeh Hassani Sangani
 
