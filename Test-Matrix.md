@@ -1,4 +1,3 @@
-# Deliverable 2
 
 ## Table of Contents
 - [Unit Tests](#unit-tests)
