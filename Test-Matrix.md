@@ -11,7 +11,7 @@
   - [myorm Base-Entity Tests](#myorm-base-entity-tests)
   - [iVaccineData Tests](#ivaccinedata-tests)
   - [vaccineDataServiceAddition Tests](#vaccinedataserviceaddition-tests)
-  - [vaccineDataController Tests](#vaccineDataController.ts)
+  - [vaccineDataController Tests](#vaccineDataController-ts)
 - [Integration Tests](#integration-tests)
   - [vaccineDataController Tests](#vaccinedatacontroller-tests)
 - [Smoke/System Tests](#smokesystem-tests)
