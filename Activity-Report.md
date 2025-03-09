@@ -163,4 +163,6 @@ Test Lead: Udhav Walia
 | Refactored the vaccine controller and services for better testing | Conner Hnatiuk | 2h | 2h |
 | Vaccine data hooks for querying | Conner Hnatiuk | 3h | 5h |
 | Writing test for vaccineController | Conner Hnatiuk | 1h | 2h |
-
+| Document Writing | Trushank Lakdawala | 3h | 2.5h |
+| Meetings | Trushank Lakdawala | 2h | 2h |
+| Team Organization | Trushank Lakdawala | 2h | 2h |
