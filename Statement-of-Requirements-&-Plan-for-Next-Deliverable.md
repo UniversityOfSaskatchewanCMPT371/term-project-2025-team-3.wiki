@@ -77,4 +77,23 @@ For this deliverable it was imperative that we had created our UI Pages for the 
 With such a short deadline from ID2 to ID3 we kept our scope for this deliverable short to allow team members to have time to do other courses. 
 
 ### Current System State 
-We have created our Clinic information page and it is ready to show to our stakeholder. Although we are having some troubles finding correct information, we are just putting in the information we have for the time being. 
+We have created our Clinic information page and it is ready to show to our stakeholder. Although we are having some troubles finding correct information, we are just putting in the information we have for the time being. Our Vaccine information page is still in the works as the hosting of the pages still needs to be figured out with help of the IT team from the college of nursing. 
+
+### Testing and Challenges
+Our testers have done an incredible job at creating a variety of unit tests for this system. It does help that our developers are now testers aswell after the loss of our Buildmaster. They have created more smoke tests along with unit tests for their own code they write. Some Maestro testing has taken place to help us ensure our UI system is well made.
+
+### Moving Forward: Focus for Deliverable 3
+1. Collaborate with Stakeholders
+   - Host PDF's needed with help from Shiv
+   - Get help about design from design team
+2. Find Accurate Information
+   - Figure out what information to put onto the pages
+3. Finish Vaccine Information Page
+   - Hosting these PDF's
+   - Display them neatly for the user
+4. Finalize Design Plans
+   - Homepage needs to be polished
+   - Likewise with Vaccine + Clinic Pages
+5. Utilize Maestro Testing
+   - Use Maestro for even more UI testing
+   - Ensure smoke tests are created
