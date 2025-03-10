@@ -175,5 +175,5 @@ Test Lead: Udhav Walia
 | Team Organization | Trushank Lakdawala | 2h | 2h |
 | integration test  | Nan Shan  | 2h | 2h |
 | stress test | Nan Shan | 1h | 2H | 
-| writing test plan | 30min | 30min |
-| testing knowledge sharing with udhav | 30min | 30min |
+| writing test plan | Nan Shan | 30min | 30min |
+| testing knowledge sharing with udhav | Nan Shan | 30min | 30min |
