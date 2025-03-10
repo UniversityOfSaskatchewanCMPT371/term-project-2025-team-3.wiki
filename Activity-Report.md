@@ -176,4 +176,7 @@ Test Lead: Udhav Walia
 | integration test  | Nan Shan  | 2h | 2h |
 | stress test | Nan Shan | 1h | 2H | 
 | writing test plan | Nan Shan | 30min | 30min |
-| testing knowledge sharing with udhav | Nan Shan | 30min | 30min |
+| testing knowledge sharing with udhav | Nan Shan | 45min | 45min |
+| testing planning/knowledge sharing about stress tests and system tests with nan | Udhav Walia | 45 mins | 45 mins|
+| Integration Testing for clinic-info.tsx and other file | Udhav Walia | 3h | 3h|
+|System Testing | Udhav Walia | 1h | 1h|
