@@ -146,6 +146,8 @@ Developer Lead: Conner Hnatiuk
 5. [Refactor] Home page restyling est time: 1h, time: 3h
 6. Refactored the vaccine controller and services for better testing time: 2h
 7. Vaccine data hooks for querying est time: 3h, time: 5h
+8. Code Review time 1h
+9. Writing unit tests est time: 3h, time: 5h
 
 Project Manager: Trushank Lakdawala
  
@@ -164,6 +166,8 @@ Test Lead: Udhav Walia
 | Refactored the vaccine controller and services for better testing | Conner Hnatiuk | 2h | 2h |
 | Vaccine data hooks for querying | Conner Hnatiuk | 3h | 5h |
 | Writing test for vaccineController | Conner Hnatiuk | 1h | 2h |
+| Writing test for vaccineData hooks | Conner Hnatiuk | 1h | 1.5h |
+| Team meeting, code review | Conner Hnatiuk | 1h | 1h |
 | Document Writing | Trushank Lakdawala | 3h | 2.5h |
 | Meetings | Trushank Lakdawala | 2h | 2h |
 | Team Organization | Trushank Lakdawala | 2h | 2h |
