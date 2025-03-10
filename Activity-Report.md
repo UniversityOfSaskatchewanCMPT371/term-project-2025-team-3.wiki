@@ -137,6 +137,8 @@ Risk Manager/Developer: Alex Friesen
 5. Created test matrix time: 30m
 
 Developer: Marziyeh Hassani Sangani
+1. knowledge sharing with Udhav time: 1h
+2. unit testing for searchVaccine estimated time: 30 min, actual time: 3h
 
 Developer Lead: Conner Hnatiuk
 1. Knowledge Sharing w/ Alex est time: 30min, time: 1h
