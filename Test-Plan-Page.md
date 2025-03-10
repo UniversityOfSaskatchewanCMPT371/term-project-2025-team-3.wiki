@@ -64,3 +64,61 @@ Testing Vaccine-info.txx file – Testing the vaccine-info.txx file requires add
    - Test execution results which includes pass and failed tests, logs.
 
 Tools For Testing - Jest (typescript files) for the testing of the functions.
+
+
+
+
+# Deliverable 3:
+
+**Testing Overview**:
+
+  Testing Scope:
+   - Frontend components including various UI elements (search bar, buttons, clicks, navigation, and more), and some backend components.
+
+  Exclusion:
+   - Non-UI related frontend testing, non-backend testing outside the specified scope.
+
+  Test Type:
+   - Focusing on system testing, stress testing, UI testing, and additional integration testing.
+
+**Testing Objective**:
+
+   - Verifying the functionality and usability of the frontend UI, including search bar, buttons, clicks, navigation, and other elements.
+   - Testing the performance and scalability of the backend under stress.
+   - Ensuring proper integration between frontend and backend components.
+   - Validating error handling scenarios in both frontend and backend.
+
+**Testing Strategy**:
+
+   Functional Testing:
+
+   - UI Testing: Using Maestro to test the user interface, ensuring all elements (search bar, buttons, clicks, navigation, etc.) function as 
+     expected.
+   - Unit Testing: Testing individual functions and methods of backend services, validating correctness.
+   - Validating proper execution of backend rules.
+
+   Performance Testing:
+   - Stress Testing: Using JMeter to test the backend under various loads, simulating high-traffic scenarios.
+
+   Error Handling:
+   - Ensuring proper and consistent error codes are returned in both frontend and backend.
+   - Verifying error logs and handling in UI and backend services.
+
+   Integration Testing:
+   - System Testing: Using Maestro to test interactions within backend components and between frontend and backend.
+   - UI Integration Testing: Testing backend functions through UI interactions (search bar, buttons, clicks, navigation, etc.) to ensure 
+     seamless operation.
+
+**Test Matrix**:
+   - Test Cases: Detailed test cases and scripts for UI elements and backend functions, defining inputs, actions, and expected results.
+   - Test Data: Specific datasets used for testing purposes, covering various scenarios and edge cases.
+   - Tester: Assigned personnel responsible for executing each test case and reporting results.
+
+**Test Reports**:
+   - Test execution results including pass and failed tests, logs, and observations.
+
+**Tools For Testing**: 
+   - Jest (typescript files) for the testing of the functions.
+   - Maestro: For system and UI testing.
+   - JMeter: For performance testing.
+
