@@ -182,3 +182,5 @@ Test Lead: Udhav Walia
 | testing planning/knowledge sharing about stress tests and system tests with nan | Udhav Walia | 45 mins | 45 mins|
 | Integration Testing for clinic-info.tsx and other file | Udhav Walia | 3h | 3h|
 |System Testing | Udhav Walia | 1h | 1h|
+|Knowledge Sharing | Marizyeh | 1h | 1h |
+|unit testing for search Vaccine | Marizyeh | 30 min | 3h |
