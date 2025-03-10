@@ -168,6 +168,8 @@ Test Lead: Udhav Walia
 | Writing test for vaccineController | Conner Hnatiuk | 1h | 2h |
 | Writing test for vaccineData hooks | Conner Hnatiuk | 1h | 1.5h |
 | Team meeting, code review | Conner Hnatiuk | 1h | 1h |
+| Updated design document and plans | Conner Hnatiuk | 1h | 1.5h |
+| Helped team members via messaging and explained code | 3h | 3h |
 | Document Writing | Trushank Lakdawala | 3h | 2.5h |
 | Meetings | Trushank Lakdawala | 2h | 2h |
 | Team Organization | Trushank Lakdawala | 2h | 2h |
