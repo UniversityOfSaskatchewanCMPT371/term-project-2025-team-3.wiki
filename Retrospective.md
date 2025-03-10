@@ -69,3 +69,58 @@
 * (+1/-0) The full on requirements of documents 
 * (+0/-0) Getting development environments on some systems
 * (+0/-0) Certain packages are not as easily accessible within the React Native Expo system
+
+
+# Retrospected Session
+
+## CMPT 371 ID3 Retrospective
+
+### Session details:
+
+**Date**: Sunday, March 9th, 2025 at 9:53:08 PM GMT-06:00
+
+**URL**: https://app.retrospected.com/game/3UUK-vzwJ
+
+**Participants**: Alex Friesen, Anonymous User, Conner Hnatiuk, Trushank Lakdawla
+
+**Posts**: 16
+
+**Votes**: 1
+
+### Actions
+
+
+
+### Posts
+
+  
+#### What went well?
+
+* (+0/-0) the front end function are working good
+* (+0/-0) Good use of github branches and pull requests
+* (+0/-0) More tests and features
+* (+0/-0) We took over the build masters tasks well
+* (+0/-0) Our team communication
+* (+0/-0) Our team coordination
+
+  
+#### What went less well?
+
+* (+1/-0) Team meeting conflicts
+* (+0/-0) git file push to main, after code freeze
+* (+0/-0) Other courses
+* (+0/-0) The little time we had
+
+  
+#### What should we try to do next time?
+
+* (+0/-0) spend more time on testing, start a little early and more communication with developer
+* (+0/-0) Do more planning
+* (+0/-0) Figure out correct due dates
+
+  
+#### What is puzzling/challenging us?
+
+* (+0/-0) writing integration tests that involves all the previous file.
+* (+0/-0) Continous Intregation Documents
+* (+0/-0) test matrix
