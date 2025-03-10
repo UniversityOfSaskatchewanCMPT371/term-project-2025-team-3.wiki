@@ -173,3 +173,7 @@ Test Lead: Udhav Walia
 | Document Writing | Trushank Lakdawala | 3h | 2.5h |
 | Meetings | Trushank Lakdawala | 2h | 2h |
 | Team Organization | Trushank Lakdawala | 2h | 2h |
+| integration test  | Nan Shan  | 2h | 2h |
+| stress test | Nan Shan | 1h | 2H | 
+| writing test plan | 30min | 30min |
+| testing knowledge sharing with udhav | 30min | 30min |
