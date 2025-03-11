@@ -141,7 +141,7 @@ Developer: Marziyeh Hassani Sangani
 2. unit testing for searchVaccine estimated time: 30 min, actual time: 3h
 
 Developer Lead: Conner Hnatiuk
-1. Knowledge Sharing w/ Alex est time: 30min, time: 1h
+1. Knowledge Sharing w/ Alex time: 30min
 2. [Feature] Vaccine list page est time: 2h, time: 3h
 3. Creating Github issues time: 2h
 4. [Feature] Retrieve and store vaccine info time: 4h
@@ -159,8 +159,8 @@ Test Lead: Udhav Walia
 
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
-| Planning/Knowledge Sharing w/ Conner | Alex Friesen | 30min | 1h |
-| Planning/Knowledge Sharing w/ Alex | Conner Hnatiuk | 30min | 1h |
+| Planning/Knowledge Sharing w/ Conner | Alex Friesen | 30min | 30min |
+| Planning/Knowledge Sharing w/ Alex | Conner Hnatiuk | 30min | 30min |
 | [Feature] Vaccine list page | Conner Hnatiuk | 2h | 3h |
 | Creating Github issues | Conner Hnatiuk | 2h | 2h |
 | [Feature] Retrieve and store vaccine info | Conner Hnatiuk | 4h | 4h |
