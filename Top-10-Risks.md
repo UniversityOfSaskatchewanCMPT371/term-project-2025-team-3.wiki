@@ -48,7 +48,7 @@ Contingency Plan:
 Create a plan that involves reducing the scope of the deliverable so it can all be completed on time. Plan a group meeting to get a complete understanding of the problems facing each team member and coordinate as a group to solve them.
 
 
-### 5. Problems Building on Expo: Severity: medium, Risk high  
+### 5. Problems Building on Expo: Severity: medium, Risk low  
 Building on expo has been quite the challenge. Some of our computers are too slow or sometimes the application crashes and doesn't even start. We are having quite the trouble having an emulator running for an android phone. With some users being able too along with a limited amount of builds with the free trial it becomes very difficult to build many stages of our program
   
 Mitigation Plan:
