@@ -1,4 +1,12 @@
 
+# important!!!
+Update this counter:
+next available test id: 132
+
+Also important add the tests to the test matrix that is linked in the `documents` channel in Discord (just search for test matrix)
+
+
+
 ## Table of Contents
 - [Unit Tests](#unit-tests)
   - [[Feature] Location Data #14](#tests-for-feature-location-data-14)
@@ -320,6 +328,17 @@
 | 117     | should return false indicating vaccine list out of date            | Checks what happens as the local version is out of date                                    | Ensures that false is recieved when local version is out of date                            | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts`         | Conner Hnatiuk | 2025-03-08  |
 | 118     | should return true indicating vaccine list is up to date           | Checks what happens as the local version is up to date                                     | Ensures that true is recieved when local version is up to date                              | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts`         | Conner Hnatiuk | 2025-03-08  |
 | 119     | should throw error, the remote version number is less than local   | Checks what happens as the local version is newer than the remote                          | Ensures that an error is thrown when local is newer than remote, should not be the case     | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts`         | Conner Hnatiuk | 2025-03-08  |
+
+## MapEmbed Component
+| Test ID | Test Name                                           | Description                                                                              | Purpose                                                                                     | Status | Written By    | File                                   | Tested By     | Time        |
+|---------|-----------------------------------------------------|------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------|---------------|----------------------------------------|---------------|-------------|
+| 128     | throws error when no location is provided           | Checks that an error is thrown when no location is provided                              | Ensures proper error handling for missing location data                                     | Passed | Alex Friesen  | `components/__tests__/map.test.tsx`    | Alex Friesen  | 2025-03-13  |
+| 129     | renders correctly with name and address            | Verifies that the HTML contains the correct URL     | Ensures URL generation works with name/address input               | Passed | Alex Friesen  | `components/__tests__/map.test.tsx`    | Alex Friesen  | 2025-03-13  |
+| 130     | renders correctly with latitude and longitude       | Verifies that the HTML contains the correct URL when given a latitude and longatude| Ensures URL generation works with coordinates                                  | Passed | Alex Friesen  | `components/__tests__/map.test.tsx`    | Alex Friesen  | 2025-03-13  |
+| 131     | calls logger.info on onLoadStart and onLoadEnd events | Simulates load events and verifies logger.info is called             | Ensures it webview starts and stops loading                           | Passed | Alex Friesen  | `components/__tests__/map.test.tsx`    | Alex Friesen  | 2025-03-13  |
+
+
+
 
 ---
 
