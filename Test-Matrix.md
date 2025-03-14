@@ -3,7 +3,7 @@
 Update this counter:
 next available test id: `131`
 
-Also important add the tests to the test matrix that is linked in the `documents` channel in Discord (just search for test matrix)
+Also important, add the tests to the test matrix that is linked in the `documents` channel in Discord (just search for test matrix)
 
 
 
