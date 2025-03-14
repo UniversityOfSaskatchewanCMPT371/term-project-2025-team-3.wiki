@@ -1,7 +1,7 @@
 
 # important!!!
 Update this counter:
-next available test id: 132
+next available test id: `131`
 
 Also important add the tests to the test matrix that is linked in the `documents` channel in Discord (just search for test matrix)
 
@@ -335,8 +335,6 @@ Also important add the tests to the test matrix that is linked in the `documents
 | 128     | throws error when no location is provided           | Checks that an error is thrown when no location is provided                              | Ensures proper error handling for missing location data                                     | Passed | Alex Friesen  | `components/__tests__/map.test.tsx`    | Alex Friesen  | 2025-03-13  |
 | 129     | renders correctly with name and address            | Verifies that the HTML contains the correct URL     | Ensures URL generation works with name/address input               | Passed | Alex Friesen  | `components/__tests__/map.test.tsx`    | Alex Friesen  | 2025-03-13  |
 | 130     | renders correctly with latitude and longitude       | Verifies that the HTML contains the correct URL when given a latitude and longatude| Ensures URL generation works with coordinates                                  | Passed | Alex Friesen  | `components/__tests__/map.test.tsx`    | Alex Friesen  | 2025-03-13  |
-| 131     | calls logger.info on onLoadStart and onLoadEnd events | Simulates load events and verifies logger.info is called             | Ensures it webview starts and stops loading                           | Passed | Alex Friesen  | `components/__tests__/map.test.tsx`    | Alex Friesen  | 2025-03-13  |
-
 
 
 
