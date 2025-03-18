@@ -186,6 +186,21 @@ Test Lead: Udhav Walia
 |unit testing for search Vaccine | Marizyeh | 30 min | 3h |
 
 # Deliverable 4
+Risk Manager/Developer: Alex Friesen  
+1. [Feature] Display Clinic Page #78 est time: 4h, time 5h
+2. update risk document: est time 1h, time 1h15m
+
+Developer: Marziyeh Hassani Sangani  
+
+Developer Lead: Conner Hnatiuk  
+1. Troubleshooting and bug fixing PDF storage and downloading pt1. est time: 4h, time: 5h  
+
+Project Manager: Trushank Lakdawala  
+ 
+Tester: Nan Shan  
+
+Test Lead: Udhav Walia  
+
 
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
