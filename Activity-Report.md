@@ -193,7 +193,7 @@ Risk Manager/Developer: Alex Friesen
 Developer: Marziyeh Hassani Sangani  
 
 Developer Lead: Conner Hnatiuk  
-1. Troubleshooting and bug fixing PDF storage and downloading pt1. est time: 4h, time: 5h  
+1. Troubleshooting and bug fixing PDF storage and downloading pt1. est time: 5h, time: 5h  
 
 Project Manager: Trushank Lakdawala  
  
