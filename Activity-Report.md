@@ -184,3 +184,9 @@ Test Lead: Udhav Walia
 |System Testing | Udhav Walia | 1h | 1h|
 |Knowledge Sharing | Marizyeh | 1h | 1h |
 |unit testing for search Vaccine | Marizyeh | 30 min | 3h |
+
+# Deliverable 4
+
+| Task | Person Responsible | Estimated Time | Actual Time | Notes |
+|------|--------------------|---------------|------------|---------|
+| Troubleshooting and bug fixing PDF storage and downloading pt1 | Conner Hnatiuk | 4h | 5h |
