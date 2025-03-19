@@ -189,6 +189,7 @@ Test Lead: Udhav Walia
 Risk Manager/Developer: Alex Friesen  
 1. [Feature] Display Clinic Page #78 est time: 4h, time 5h
 2. update risk document: est time 1h, time 1h15m
+3. [Feature] improve clinic loading performance #79 est time: 5h, time 3h
 
 Developer: Marziyeh Hassani Sangani  
 
