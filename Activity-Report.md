@@ -190,6 +190,7 @@ Risk Manager/Developer: Alex Friesen
 1. [Feature] Display Clinic Page #78 est time: 4h, time 5h
 2. update risk document: est time 1h, time 1h15m
 3. [Feature] improve clinic loading performance #79 est time: 5h, time 3h
+4. Pair programming and planning with Nan: time 30m
 
 Developer: Marziyeh Hassani Sangani  
 
@@ -199,6 +200,7 @@ Developer Lead: Conner Hnatiuk
 Project Manager: Trushank Lakdawala  
  
 Tester: Nan Shan  
+1. Pair programming and planning with Alex: time 30m
 
 Test Lead: Udhav Walia  
 
