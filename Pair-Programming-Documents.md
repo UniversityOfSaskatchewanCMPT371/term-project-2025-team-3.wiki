@@ -16,5 +16,20 @@
 * Complete the styling updates and review the impact.
 * Test the header fix to ensure consistency across the application
 
+---
 
+**Participants:** Alex & Marzi
 
+**Date:** 20 Murch 2025
+
+**Topics Discussed**
+* Reviewed recent changes in the layout file and added new styles.
+* Analyzed the behavior of the default header and identified display issues.
+
+**Decisions & Action Items**
+* Removed the default header since it did not display as intended.
+* Designed and implemented a custom header to ensure better control over layout and styling.
+
+**Next Steps**
+* Finalize the custom header design and integrate it into the application.
+* Test the new header implementation for consistency across different screens.
