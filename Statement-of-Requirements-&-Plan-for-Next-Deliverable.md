@@ -82,7 +82,7 @@ We have created our Clinic information page and it is ready to show to our stake
 ### Testing and Challenges
 Our testers have done an incredible job at creating a variety of unit tests for this system. It does help that our developers are now testers aswell after the loss of our Buildmaster. They have created more smoke tests along with unit tests for their own code they write. Some Maestro testing has taken place to help us ensure our UI system is well made.
 
-### Moving Forward: Focus for Deliverable 3
+### Moving Forward: Focus for Deliverable 4
 1. Collaborate with Stakeholders
    - Host PDF's needed with help from Shiv
    - Get help about design from design team
@@ -97,3 +97,8 @@ Our testers have done an incredible job at creating a variety of unit tests for 
 5. Utilize Maestro Testing
    - Use Maestro for even more UI testing
    - Ensure smoke tests are created
+
+## Deliverable 4
+
+### Requirements for the System 
+The system requirments for deliverable 4 were to collaborate with our stakeholders to figure out design details. From those instructions given to us our requirment was to adhere to those design decsions and recreate our homepage to their vision using the correct fonts, colours and logos. Secondly we had to have 
