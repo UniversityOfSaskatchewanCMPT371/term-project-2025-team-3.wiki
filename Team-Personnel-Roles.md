@@ -62,3 +62,19 @@ For this deliverable we lost our buildmaster. This caused our team to go down to
 **Build Master:** Conner Hnatiuk, Udhav Walia, Trushank Lakdawala
 
 **Developer/Tester** Marziyeh Sangani, Alex Friesen, Nan Shan
+
+
+# Deliverable 4
+We've been granted access that our roles remain the same throughout the rest of the deliverables as it would cause alot of unecessary trouble and make us lose valuable time for our project that is due soon. We make developers testers aswell, as they help out with testing their own programs or other ones whenever needed. To ensure that both developers and testers are getting the same learning and experience we do quite a bit of pair programming as a group. Testers work along side testers and developers work along side developers along with testers and developers. This allows us to have quite a close knit group that knows all aspects of the systems. 
+
+**Project Manager:** Trushank Lakdawala
+
+**Lead Developer:** Conner Hnatiuk
+
+**Lead Tester:** Udhav Walia
+
+**Build Master:** Conner Hnatiuk, Udhav Walia (Part-time)
+
+**Risk Manager:** Alex Friesen (Part-time)
+
+**Developer/Tester** Marziyeh Sangani, Alex Friesen, Nan Shan
