@@ -208,3 +208,7 @@ Test Lead: Udhav Walia
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
 | Troubleshooting and bug fixing PDF storage and downloading pt1 | Conner Hnatiuk | 4h | 5h |
+| PDF storage and downloading completed | Conner Hnatiuk | 5h | 5h |
+| Merging branches for feature freeze | Conner Hnatiuk | 1h | 2h |
+| Fixing typedoc and coverage testing workflows | Conner Hnatiuk | 30 min | 1h | Had to wait for it to build so it took longer |
+| Created a test database that will be used when jest is running to test SQL queries | Conner Hnatiuk | 5h | 6h | Had to pivot part way through, Alex helped with good suggestions and ideas |
