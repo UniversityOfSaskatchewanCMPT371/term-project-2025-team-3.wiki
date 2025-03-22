@@ -73,8 +73,8 @@ We've been granted access that our roles remain the same throughout the rest of 
 
 **Lead Tester:** Udhav Walia
 
-**Build Master:** Conner Hnatiuk, Udhav Walia (Part-time)
+**Build Master (Part-time):** Conner Hnatiuk, Udhav Walia
 
-**Risk Manager:** Alex Friesen (Part-time)
+**Risk Manager (Part-time):** Alex Friesen
 
 **Developer/Tester** Marziyeh Sangani, Alex Friesen, Nan Shan
