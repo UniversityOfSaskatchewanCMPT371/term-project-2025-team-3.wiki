@@ -98,7 +98,29 @@ Our testers have done an incredible job at creating a variety of unit tests for 
    - Use Maestro for even more UI testing
    - Ensure smoke tests are created
 
-## Deliverable 4
+## Deliverable 4 Statement of Requirements
+### Introduction 
+This document will outline the functional and non-function requirements the system had to meet for deliverable 4. Along with that the testing strategies for the components finished during the deliverable.  
 
-### Requirements for the System 
-The system requirments for deliverable 4 were to collaborate with our stakeholders to figure out design details. From those instructions given to us our requirment was to adhere to those design decsions and recreate our homepage to their vision using the correct fonts, colours and logos. Secondly we had to have 
+### Functional Requirements 
+   - The Clinic Information Page
+      - Must Display: Clinic Name, Address, Hours, Contact
+      - [Feature] Display Clinic Page #78
+      - Ease of use UI elements and colours to the resquest of the stakeholder
+   - The Vaccine Information Page 
+      - Must Display: Vaccine Name, Description, Dosage
+      - Must show the PDF for the vaccine document from external website
+      - [Feature] Display Vaccine Page/PDF #89
+### Non-Functional Requirements
+   - Design Elements Colouring/Fonts/Logo 
+      - Collaboration with design team led us in the right direction 
+      - Use USASK green and light gray for primary colours
+      - Use Myriad Pro for the font overall the app. 
+      - Switch from SHA Logo to College of Nursing logo
+      - [Feature] Add Font #81
+      - [Feature] Add Color Pallet #80
+    - Peformance 
+      - Display only a few clinics at a time instead of all of them at once. 
+      - [Feature] Improve Clinic Loading Performance
+
+
