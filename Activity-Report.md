@@ -186,11 +186,12 @@ Test Lead: Udhav Walia
 |unit testing for search Vaccine | Marizyeh | 30 min | 3h |
 
 # Deliverable 4
-Risk Manager/Developer: Alex Friesen  
+Risk Manager/Developer: Alex Friesen **total est time: 12h 30m, total time: 11h 45m**  
 1. [Feature] Display Clinic Page #78 est time: 4h, time 5h
 2. update risk document: est time 1h, time 1h15m
 3. [Feature] improve clinic loading performance #79 est time: 5h, time 3h
 4. Pair programming and planning with Nan: time 30m
+5. [Tests]  Test Clinic page UI: time 2h
 
 Developer: Marziyeh Hassani Sangani  
 
@@ -212,3 +213,9 @@ Test Lead: Udhav Walia
 | Merging branches for feature freeze | Conner Hnatiuk | 1h | 2h |
 | Fixing typedoc and coverage testing workflows | Conner Hnatiuk | 30 min | 1h | Had to wait for it to build so it took longer |
 | Created a test database that will be used when jest is running to test SQL queries | Conner Hnatiuk | 5h | 6h | Had to pivot part way through, Alex helped with good suggestions and ideas |
+| [Feature] Display Clinic Page #78                                                             | Alex Friesen       | 4h             | 5h          |                                                                     |
+| update risk document                                                                          | Alex Friesen       | 1h             | 1h15m      |                                                                     |
+| [Feature] improve clinic loading performance #79                                              | Alex Friesen       | 5h             | 3h          |                                                                     |
+| Pair programming and planning with Nan                                                        | Alex Friesen       | 30m            | 30m         |                                                                     |
+| [Tests] Test Clinic page UI                                                                   | Alex Friesen       | 2h             | 2h          |                                                                     |
+| Pair programming and planning with Alex                                                        | Nan       | 30m            | 30m         |                                                                     |
