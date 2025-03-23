@@ -103,16 +103,16 @@ Our testers have done an incredible job at creating a variety of unit tests for 
 This document will outline the functional and non-function requirements the system had to meet for deliverable 4. Along with that the testing strategies for the components finished during the deliverable.  
 
 ### Functional Requirements 
-   - The Clinic Information Page
+   - Implemented The Clinic Information Page
       - Must Display: Clinic Name, Address, Hours, Contact
       - [Feature] Display Clinic Page #78
       - Ease of use UI elements and colours to the resquest of the stakeholder
-   - The Vaccine Information Page 
+   - Implemented The Vaccine Information Page 
       - Must Display: Vaccine Name, Description, Dosage
       - Must show the PDF for the vaccine document from external website
       - [Feature] Display Vaccine Page/PDF #89
 ### Non-Functional Requirements
-   - Design Elements Colouring/Fonts/Logo 
+   - Improved Design Elements Colouring/Fonts/Logo 
       - Collaboration with design team led us in the right direction 
       - Use USASK green and light gray for primary colours
       - Use Myriad Pro for the font overall the app. 
@@ -122,5 +122,15 @@ This document will outline the functional and non-function requirements the syst
     - Peformance 
       - Display only a few clinics at a time instead of all of them at once. 
       - [Feature] Improve Clinic Loading Performance
+### Current System State 
+    - The Clinic Information page and Vaccine Information page are properly implemented along with stakeholder-approved design. Recent improvments have enchanced clinic information loading peformance. Fonts and colours have been updated to its proper style on the homepage aswell. Maestro testing has also been created along with unit tests that the developers make for their own functions. Stress testing on the loading of PDF's and clinics have been implmemented. 
+### Testing
+    - Testing strategies
+        - Unit Tests: Written by developers for their own code and functions 
+        - Smoke Tests: writtem by developers and testers together for the overall system to be deployed in the "develop" branch
+        - UI Testing: Done using Maestro to do automatic UI testing 
+        - SQLite Testing: Done using mockups of a database
+### Challenges 
+    - With a team of six, and a busy end of yeat schedule our time is limited for this deliverable once again. The way we counteract this is ensuring our scope and overall requirements of the system with the stakeholder. Those being having the Clinic Information Page and Vaccine Information Page working correctly. Along with this we need to have continued cooperation with the College of Nursing to host the PDF's. 
 
 
