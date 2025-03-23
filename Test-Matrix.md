@@ -1,7 +1,7 @@
 
 # important!!!
 Update this counter:
-next available test id: `131`
+next available test id: `134`
 
 Also important, add the tests to the test matrix that is linked in the `documents` channel in Discord (just search for test matrix)
 
@@ -365,6 +365,10 @@ Also important, add the tests to the test matrix that is linked in the `document
 |---------|----------------------------|-------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|---------|---------------|---------------------------------------|----------------|-------------|
 | 126     | System Test: Search Clinics | Launches the app, navigates to Clinic Information, searches for "Swift Current", and verifies the search result is visible.  | Verify that the search functionality works correctly for clinics.       | Passed  | Alex Friesen | maestro/search-clinics.yaml          | Alex Friesen   | 2025-03-04  |
 | 127 | System Test: system-test.yaml | Launches the app, checks all the buttons are visible on the screen homepage , tapsonn Clinic-info button and checks if the search bar and the clinic centre are available, Tests the search bar for clinic info and checks if the centre narrows down according to search and goes back to homepage, goes to vaccine-info page and checks if everything is visible on the page and tests the search functionality for vaccine info list and goes back to homepage.| Ensures the system works perfectly including the search functionality and the display of clinic and vaccine lists. | Passed  | Udhav Walia | maestro/system-tests/system-test.yaml | Udhav Walia | 2025-03-09 |
+| 127     | System Test: system-test.yaml      | Launches the app, checks that all homepage buttons are visible, taps the Clinic-info button, verifies the search bar and clinic centre, tests search functionality for both clinic and vaccine info, and returns to the homepage. | Ensures the system works perfectly including search functionality and display of clinic and vaccine lists. | Passed  | Alex Friesen | maestro/system-tests/system-test.yaml | Alex Friesen | 2025-03-22 |
+| 131     | System Test: View Clinic by Address | Launches the app, navigates to Clinic Info, taps on Search, inputs "gama medical center", taps on the matching result, and verifies that clinic details are visible. | Verify that searching by clinic address returns the correct results.      | Passed | Alex Friesen | maestro/view-clinic-by-addr.yml        | Alex Friesen | 2025-03-22 |
+| 132     | System Test: View Clinic by City    | Launches the app, navigates to Clinic Info, taps on Search, inputs "Swift Current", taps on the matching result, and verifies that clinic details are visible. | Verify that searching by clinic city returns the correct results.         | Passed | Alex Friesen | maestro/view-clinic-by-city.yml        | Alex Friesen | 2025-03-22 |
+| 133     | System Test: View Clinic by Name    | Launches the app, navigates to Clinic Info, taps on Search, inputs "Abderdeen", taps on the matching result, and verifies that clinic details are visible. | Verify that searching by clinic name returns the correct results.         | Passed | Alex Friesen | maestro/view-clinic-by-name.yml        | Alex Friesen | 2025-03-22 |
 
 
 
