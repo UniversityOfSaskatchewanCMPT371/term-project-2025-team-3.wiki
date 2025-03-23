@@ -8,25 +8,18 @@ More pair programming. Make sure specific group members are not being ignored or
 This is a problem that is continuously affecting the project but is at risk of becoming endemic, so the contingency plan includes the mitigation plan. The contingency plan will also include increasing the number of group meetings. These meetings must be structured and serve a clear purpose.
   
 ### 2. Challenges Learning and Using New Technology: Probability: medium, Severity: medium
-This project includes many technologies that only a few months ago were completely new to our team, also our build master leaving  
-forced other parts of the group to learn how to complete his role. Learning this new technology is likely going to mean that some of  
-the code written earlier in the semester needs to be refactored because it is harder for people with less experience with a technology  
-to predict problems that their code might cause later in development.  
+This project includes many technologies that only a few months ago were completely new to our team, also our build master leaving forced other parts of the group to learn how to complete his role. Learning this new technology is likely going to mean that some of the code written earlier in the semester needs to be refactored because it is harder for people with less experience with a technology to predict problems that their code might cause later in development.  
   
 **Mitigation Plan**:  
 Use code reviews to prevent problems that lead to the need to refactor.
-Ensure that people have someone to contact if they need help. Make sure to check in on group member's progress and provide support if
-needed. Pair programming could help. 
+Ensure that people have someone to contact if they need help. Make sure to check in on group member's progress and provide support if needed. Pair programming could help. 
 
 **Contingency plan**:  
-Ensure that problems with the implementation of closed issues are discussed in a meeting,  
-and if the group determines the best course of action is to refactor, create a new issue.
+Ensure that problems with the implementation of closed issues are discussed in a meeting, and if the group determines the best course of action is to refactor, create a new issue.
 
   
 ### 3. Conflicts with other classes:  Probability: high, Severity: medium  
-At the end of the semester, the workload from classes usually increases. Many large projects are due  
-soon, and this may lead to group members having less time to focus on this project. This might slow down our  
-development.   
+At the end of the semester, the workload from classes usually increases. Many large projects are due soon, and this may lead to group members having less time to focus on this project. This might slow down our development.   
   
 **Mitigation Plan**:  
 Ensure we focus on completing essential features to complete the app first.  
@@ -45,18 +38,14 @@ Create a plan that involves reducing the scope of the deliverable so it can all 
 
 
 ### 5. Meeting Nursing Style requirements: Probablility: medium, Severity: medium  
-The style requirements for the college of nursing are somewhat complicated and limiting. It is a challenge to ensure that  
-everyone is aware of these requirements and how to follow them. It is also a challenge to redesign our application to meet those  
-requirements.  
+The style requirements for the college of nursing are somewhat complicated and limiting. It is a challenge to ensure that everyone is aware of these requirements and how to follow them. It is also a challenge to redesign our application to meet those requirements.  
   
 **Mitigation Plan**:  
 Share with our stake holder our new design ideas and find one they like and follows the guidelines.  
-Discuss in a meeting the design requirements and ensure that everyone has looked at the nursing design  
-guideline document.  
+Discuss in a meeting the design requirements and ensure that everyone has looked at the nursing design guideline document.  
   
 Contingency plan:  
-Create an issue to fix the design errors that remain in our program, if they still exist at the end of our  
-project despite our mitigation.  
+Create an issue to fix the design errors that remain in our program, if they still exist at the end of our project despite our mitigation.  
   
 ### 6. Testing Being Overlooked: Probability: medium, Severity: medium
 Our developer and tester roles are combined, so ensuring that testing is not overlooked could be a challenge.  
@@ -71,14 +60,10 @@ If needed we could revert to designated developers and testers.
 
   
 ### 7. The ORM causes problems in development: Probability: low, Severity: medium  
-We have our own ORM. It is very simple and only has a few of the features that most orms have.  
-In the orm's defence, it is better than writing it in raw sql because sql is not easy to maintain or modify.  
-We are mostly done with writing code that uses the database so the probability that this leads to a problem is  
-low.
+We have our own ORM. It is very simple and only has a few of the features that most orms have. In the orm's defence, it is better than writing it in raw sql because sql is not easy to maintain or modify. We are mostly done with writing code that uses the database so the probability that this leads to a problem is low.
 
 **Mitigation Plan**:  
-When planning future parts of the project keep in mind what sql operations will be needed and if the orm will limit  
-them. If more features are required from the orm plan them and create an issue for them.
+When planning future parts of the project keep in mind what sql operations will be needed and if the orm will limit them. If more features are required from the orm plan them and create an issue for them.
 
 **Contingency plan**:  
 If there is no way for your feature to be completed using the orm (even if you add functionality to it). Just store stuff using expo storage libraries. You don't need sql for what you are doing.
@@ -107,9 +92,7 @@ If the app is not working on IOS we can delegate the task of fixing it to people
 
   
 ### 10. Changing stakeholder requirements: Probability: medium, Severity: medium  
-This is always a possibility even this late. We only recently were informed of the nursing style guidelines, so it's  
-possible that now that the college of nursing seems to be paying more attention to our project they change our  
-requirements.  
+This is always a possibility even this late. We only recently were informed of the nursing style guidelines, so it's possible that now that the college of nursing seems to be paying more attention to our project they change our requirements.  
 
     
 **Mitigation Plan**:  
