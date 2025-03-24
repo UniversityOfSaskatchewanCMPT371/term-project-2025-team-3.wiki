@@ -221,6 +221,7 @@ Test Lead: Udhav Walia
 | Pair programming and planning with Alex  | Nan       | 30m  | 30m | 
 | Pair programming with Marzi | Conner Hnatiuk | 30m | 1h |
 | Design document | Conner Hnatiuk | 1h | 1h |
+| Finally got mockdb working, created tests and fixed others | Conner Hnatiuk | 2h | 3h |
 | Pair programming with Conner | Marizyeh | 30m | 1h |
 | Pair programming with alx | Marizyeh | 30m | 30 min |
 | Setting button | Marizyeh | 1h | 3h |
