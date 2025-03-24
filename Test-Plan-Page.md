@@ -131,8 +131,7 @@ Tools For Testing - Jest (typescript files) for the testing of the functions.
 **Testing Overview**:
 
   Testing Scope:
-   - Frontend components including various UI elements (search bar, buttons, clicks, navigation, and more), and some backend components.
-
+   - Frontend components including various UI elements (map, pdf display, loading time), and some backend components.
 
 
   Test Type:
