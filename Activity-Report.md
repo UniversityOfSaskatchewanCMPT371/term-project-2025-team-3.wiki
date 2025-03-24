@@ -218,6 +218,7 @@ Test Lead: Udhav Walia
 | [Feature] improve clinic loading performance #79 | Alex Friesen       | 5h             | 3h |
 | Pair programming and planning with Nan  | Alex Friesen | 30m | 30m  |
 | testing plan doc | Nan Shan | 30m |30m |
+| testing with jmeter | Nan Shan | 3h | 1h |
 | [Tests] Test Clinic page UI | Alex Friesen | 2h | 2h |
 | Pair programming and planning with Alex  | Nan       | 30m  | 30m | 
 | Pair programming with Marzi | Conner Hnatiuk | 30m | 1h |
