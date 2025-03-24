@@ -229,3 +229,7 @@ Test Lead: Udhav Walia
 | Setting button | Marizyeh | 1h | 3h |
 | Add fonts | Marizyeh | 1h | 2.5h |
 | Add logo and name to header | Marizyeh | 2h | 4h |
+| Created ui tests for search vaccine bar and vaccine pdf display | Udhav Walia | 30 m | 30min | 
+|Updated the whole system test based on the working of system | Udhav Walia | 30m | 45 min| 
+|Discussion with nan regarding updating the old test files | Udhav Walia | 30m | 30 m|
+|Worked on the old test files to see why the tests fail | Udhav Walia | 1h | 2h |  
