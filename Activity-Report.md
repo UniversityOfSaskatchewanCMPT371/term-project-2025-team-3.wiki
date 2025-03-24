@@ -220,5 +220,9 @@ Test Lead: Udhav Walia
 | [Tests] Test Clinic page UI | Alex Friesen | 2h | 2h |
 | Pair programming and planning with Alex  | Nan       | 30m  | 30m | 
 | Pair programming with Marzi | Conner Hnatiuk | 30m | 1h |
-| Pair programming with Conner | Marizyeh | 30m | 1h |
 | Design document | Conner Hnatiuk | 1h | 1h |
+| Pair programming with Conner | Marizyeh | 30m | 1h |
+| Pair programming with alx | Marizyeh | 30m | 30 min |
+| Setting button | Marizyeh | 1h | 3h |
+| Add fonts | Marizyeh | 1h | 2.5h |
+| Add logo and name to header | Marizyeh | 2h | 4h |
