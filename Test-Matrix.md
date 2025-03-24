@@ -1,7 +1,7 @@
 
 # important!!!
 Update this counter:
-next available test id: `134`
+next available test id: `139`
 
 Also important, add the tests to the test matrix that is linked in the `documents` channel in Discord (just search for test matrix)
 
@@ -328,6 +328,15 @@ Also important, add the tests to the test matrix that is linked in the `document
 | 117     | should return false indicating vaccine list out of date            | Checks what happens as the local version is out of date                                    | Ensures that false is recieved when local version is out of date                            | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts`         | Conner Hnatiuk | 2025-03-08  |
 | 118     | should return true indicating vaccine list is up to date           | Checks what happens as the local version is up to date                                     | Ensures that true is recieved when local version is up to date                              | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts`         | Conner Hnatiuk | 2025-03-08  |
 | 119     | should throw error, the remote version number is less than local   | Checks what happens as the local version is newer than the remote                          | Ensures that an error is thrown when local is newer than remote, should not be the case     | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController.test.ts`         | Conner Hnatiuk | 2025-03-08  |
+
+#### `VaccineDataController.searchVaccines()`
+| Test ID | Test Name                                                           | Description                                                                                 | Purpose                                                                                     | Status  | Written By     | File                                                         | Tested By       | Time         |
+|---------|---------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------|---------------|--------------------------------------------------------------|-----------------|-------------|
+| 134     | should return vaccines matching the search input   | Checks what happens when the search is given an input                          | Ensures that the proper values are returned    | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController-testdb.test.ts`         | Conner Hnatiuk | 2025-03-23  |
+| 135     | should return everthing with no input   | Checks what happens when the search is given no input                          | Ensures that the proper values are returned    | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController-testdb.test.ts`         | Conner Hnatiuk | 2025-03-23  |
+| 136     | should return vaccines matching the search input with a specific field   | Checks what happens when the search is given an input with a field                          | Ensures that the proper values are returned    | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController-testdb.test.ts`         | Conner Hnatiuk | 2025-03-23  |
+| 137     | should return vaccines with matching disease   | Checks what happens when the search is by disease                      | Ensures that the proper values are returned    | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController-testdb.test.ts`         | Conner Hnatiuk | 2025-03-23  |
+| 138     | should return no vaccines if no match is found   | Checks what happens when the search is given a value with no match                        | Ensures that the proper values are returned    | Passed  | Conner Hnatiuk | `controllers/__tests__/vaccineDataController-testdb.test.ts`         | Conner Hnatiuk | 2025-03-23  |
 
 ## MapEmbed Component
 | Test ID | Test Name                                           | Description                                                                              | Purpose                                                                                     | Status | Written By    | File                                   | Tested By     | Time        |
