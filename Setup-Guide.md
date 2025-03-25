@@ -21,6 +21,18 @@ npm install
 - Select **"Mac" or "Windows"** based on your operating system.
 
 ## Run emulator  
+
+### Option 1
+
+1. Open Android Studio -> Click "More Actions" -> "Virtual Device Manager".
+
+2. Create a new device if one does not exist, if there is already a device press the start button.
+
+3. To install the `.apk` navigate to the project directory (`sk-vaaccine-app`) and run `eas build:list` (might have to run `npx eas build:list`).
+
+4. Find the newest successful build.
+
+
 Run:  
 ```bash
 npx start --android
