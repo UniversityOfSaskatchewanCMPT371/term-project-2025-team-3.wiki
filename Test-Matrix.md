@@ -1,7 +1,7 @@
 
 # important!!!
 Update this counter:
-next available test id: `156`
+next available test id: `163`
 
 Also important, add the tests to the test matrix that is linked in the `documents` channel in Discord (just search for test matrix)
 
@@ -50,6 +50,17 @@ Also important, add the tests to the test matrix that is linked in the `document
 |---------|------------------------------------|-------------------------------------------------------------------------------|---------------------------------------------------------|---------|---------------|----------------------------------------------|----------------|-------------|
 | 5       | test requestPermission granted     | Returns true when location permission is granted.                            | Validate successful permission request.                 | Passed  | Alex Friesen | `services/__tests__/LocationData.test.ts`    | Alex Friesen   | 2025-03-04  |
 | 6       | test requestPermission denied      | Returns false when location permission is denied.                            | Validate correct handling of permission denial.         | Passed  | Alex Friesen | `services/__tests__/LocationData.test.ts`    | Alex Friesen   | 2025-03-04  |
+
+### Tests for LocationData.compareLocations
+
+| Test ID | Test Name                                       | Description                                                                                 | Purpose                                            | Status | Written By    | File                                        | Tested By     | Time       |
+|---------|-------------------------------------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------|--------|---------------|---------------------------------------------|---------------|------------|
+| 159     | should return 0 for identical coords            | Validates that comparing identical coordinates returns 0.                                  | Confirm no distance between identical points.    | Passed | Alex Friesen  | `services/__tests__/LocationData.test.ts`   | Alex Friesen  | 2025-03-26 |
+| 160     | calculates distance correctly                   | Validates that comparing [0, 0] and [0, 180] returns a value between 20014 km and 20016 km.    | Confirm accurate distance computation.           | Passed | Alex Friesen  | `services/__tests__/LocationData.test.ts`   | Alex Friesen  | 2025-03-26 |
+| 161     | should throw error for out of range latitude    | Checks that an out of range latitude (ex. 100) throws an error.                             | Ensure proper input validation for latitude.       | Passed | Alex Friesen  | `services/__tests__/LocationData.test.ts`   | Alex Friesen  | 2025-03-26 |
+| 162     | should throw error for out of range longitude   | Checks that an out of range longitude (ex. 200) throws an error.                            | Ensure proper input validation for longitude.      | Passed | Alex Friesen  | `services/__tests__/LocationData.test.ts`   | Alex Friesen  | 2025-03-26 |
+
+
 
 
 #### useLocation hook
