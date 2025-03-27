@@ -1,7 +1,7 @@
 
 # important!!!
 Update this counter:
-next available test id: `163`
+next available test id: `165`
 
 Also important, add the tests to the test matrix that is linked in the `documents` channel in Discord (just search for test matrix)
 
@@ -154,6 +154,8 @@ Also important, add the tests to the test matrix that is linked in the `document
 | 35      | test handles error from clinicService       | If `getClinics` throws, sets `error`.                                                             | Confirm error handling in service failures.                       | Passed  | Alex Friesen | `hooks/__tests__/clinicData.test.ts`          | Alex Friesen   | 2025-03-04  |
 | 36      | test stores remote if remote is more recent | If fetched remote data is newer, calls `storeClinics`.                                            | Ensure local storage is updated only when needed.                 | Passed  | Alex Friesen | `hooks/__tests__/clinicData.test.ts`          | Alex Friesen   | 2025-03-04  |
 | 37      | test skips storing remote if local is more recent | If local data is newer, does not store remote data.                                               | Validate that local data remains unchanged.                       | Passed  | Alex Friesen | `hooks/__tests__/clinicData.test.ts`          | Alex Friesen   | 2025-03-04  |
+| 163      | test sorts clinics by distance when location is available  | Clinics are sorted by distance from the user when location is available.                                | Verify correct sorting (invalid coordinates go last).               | Passed  | Alex Friesen  | `hooks/__tests__/clinicData.test.ts`          | Alex Friesen   | 2025-03-26   |
+| 164      | test does not sort clinics if location services are disabled | Clinics remain in original order when location access is disabled.                                     | Ensure sorting is skipped if location services fail.                | Passed  | Alex Friesen  | `hooks/__tests__/clinicData.test.ts`          | Alex Friesen   | 2025-03-26   |
 
 ---
 
