@@ -241,4 +241,4 @@ Test Lead: Udhav Walia
 # Deliverable 5
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
-| Meeting with Charlene to get json files hosted | Conner Hnatiuk | 30m | 1.5h |
+| Meeting with Stakeholder to get json files hosted | Conner Hnatiuk | 30m | 1.5h |
