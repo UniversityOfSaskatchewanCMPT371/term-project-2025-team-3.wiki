@@ -236,3 +236,9 @@ Test Lead: Udhav Walia
 | Organizing Documents | Trushank | 2h | 3.5h |
 | Team Organization | Trushank | 1hr | 1 hr |
 | Meetings | Trushank | 2hr | 2 hr|
+
+
+# Deliverable 5
+| Task | Person Responsible | Estimated Time | Actual Time | Notes |
+|------|--------------------|---------------|------------|---------|
+| Meeting with Charlene to get json files hosted | Conner Hnatiuk | 30m | 1.5h |
