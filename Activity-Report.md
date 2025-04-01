@@ -249,4 +249,5 @@ Test Lead: Udhav Walia
 | [Bug] First time the app is opened the vaccine PDFs don't download | Conner Hnatiuk | 1h | 1h | Fixed with a 500 millisecond timeout |
 | [Feature/Bug] Vaccines removed from list now delete | Conner Hnatiuk | 2h | 2h |
 | [Refactor] Vaccine "version number" to "timestamp" and remote retrieval | Conner Hnatiuk | 1h | 1h |
+| [Refactor] Changed the layout of sub pages | Conner Hnatiuk | 2h | 2h | Made design changes then implemented them | 
 
