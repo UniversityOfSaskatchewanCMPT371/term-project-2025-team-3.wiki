@@ -245,7 +245,7 @@ Test Lead: Udhav Walia
 | Added workflow to Stakeholder github to run weekly | Conner Hnatiuk | 30m | 30m | This is on [Charlene's Repo](https://github.com/ThompsonC-collab/immsapp-data), it is where the data will be stored and fetched from. I setup a workflow with a cron job to run once a week to scrape and update the `clinicData.json` and `vaccineData.json` |
 | Reviewing and fixing the header problem | Conner Hnatiuk | 1h | 1.5h |
 | [Feature] Welcome message | Conner Hnatiuk | 2h | 2.5h | Added a remote location, controller, service, and hooks |
-| [Bug/Refactor] Font sizing is dynamic | Updated some colours | Conner Hnatiuk | 2h | 2h |
+| [Bug/Refactor] Font sizing is dynamic and Updated some colours | Conner Hnatiuk | 2h | 2h |
 | [Bug] First time the app is opened the vaccine PDFs don't download | Conner Hnatiuk | 1h | 1h | Fixed with a 500 millisecond timeout |
 | [Feature/Bug] Vaccines removed from list now delete | Conner Hnatiuk | 2h | 2h |
 | [Refactor] Vaccine "version number" to "timestamp" and remote retrieval | Conner Hnatiuk | 1h | 1h |
