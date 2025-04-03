@@ -242,6 +242,7 @@ Test Lead: Udhav Walia
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
 | Meeting with Stakeholder to get json files hosted | Conner Hnatiuk | 30m | 1.5h |
+| Back log grooming and creating github issues | Conner Hnatiuk | 1h | 1.5h |
 | Added workflow to Stakeholder github to run weekly | Conner Hnatiuk | 30m | 30m | This is on [Charlene's Repo](https://github.com/ThompsonC-collab/immsapp-data), it is where the data will be stored and fetched from. I setup a workflow with a cron job to run once a week to scrape and update the `clinicData.json` and `vaccineData.json` |
 | Reviewing and fixing the header problem | Conner Hnatiuk | 1h | 1.5h |
 | [Feature] Welcome message | Conner Hnatiuk | 3h | 3.5h | Added a remote location, controller, service, and hooks |
