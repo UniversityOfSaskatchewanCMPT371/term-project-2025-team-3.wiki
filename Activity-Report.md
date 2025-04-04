@@ -255,5 +255,8 @@ Test Lead: Udhav Walia
 | Worked on deliverable 5 presentation | Conner Hnatiuk | 30m | 1h |
 | Hot-Fixes | Conner Hnatiuk | 30m | 45m |
 | Code Review | Conner Hnatiuk | 30m | 30m |
+| [Feature] clinic distance #123 | Alex | 4h | 5h |
+| [Feature] Show closest clinic #125 | Alex | 2h | 3h |
+| Code Review | Alex | 30m | 30m | 
 
 
