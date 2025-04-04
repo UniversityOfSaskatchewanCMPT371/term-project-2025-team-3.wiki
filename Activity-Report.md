@@ -254,5 +254,6 @@ Test Lead: Udhav Walia
 | [Refactor] Updated colours, fonts and card shadows | Conner Hnatiuk | 1h | 1.5h | Some colours might still be altered after the deliverable|
 | Worked on deliverable 5 presentation | Conner Hnatiuk | 30m | 1h |
 | Hot-Fixes | Conner Hnatiuk | 30m | 45m |
+| Code Review | Conner Hnatiuk | 30m | 30m |
 
 
