@@ -495,8 +495,8 @@ Also important, add the tests to the test matrix that is linked in the `document
 
 
 ### Manual UI Testing 
-[Manual testing.docx](https://github.com/user-attachments/files/19611374/Manual.testing.docx)
-
+[Manual System testing multiple device.docx](https://github.com/user-attachments/files/19611391/Manual.System.testing.multiple.device.docx)
+[Screenshot log for each test.zip](https://github.com/user-attachments/files/19611393/Screenshot.log.for.each.test.zip)
 
 
 
