@@ -245,13 +245,15 @@ Test Lead: Udhav Walia
 ### Project Manager 
 
 ### Risk Manager (Part-time)
+
 | Person Responsible | Estimated Time | Actual Time |
-|------|--------------------|---------------|------------|
+|--------------------|---------------|------------|
 | Alex Friesen | 6 hours 30 minutes |  8 hours 30 minutes  |
 
 ### Dev Lead 
+
 | Person Responsible | Estimated Time | Actual Time |
-|------|--------------------|---------------|------------|
+|--------------------|---------------|------------|
 | Conner Hnatiuk | 21 hours 30 minutes | 27 hours 45 minutes  |
 
 ### Test Lead
