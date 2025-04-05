@@ -359,7 +359,7 @@ Test Lead: Udhav Walia
 | pair testing with Udhav | Nan Shan | 45min | 45min|
 
 
-| Total Actual Time |  |
+| Total Actual Time | 9.75hr |
 |-------------------|-----|
 
 ### Udhav Walia
