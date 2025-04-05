@@ -261,6 +261,9 @@ Test Lead: Udhav Walia
 ### Developers/Testers
 
 
+## Personal Activity 
+
+### Conner Hnatiuk
 
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
@@ -279,6 +282,11 @@ Test Lead: Udhav Walia
 | Hot-Fixes | Conner Hnatiuk | 30m | 45m |
 | Code Review | Conner Hnatiuk | 30m | 30m |
 | Wrote unit tests for WelcomeFactController and WelcomeFactService | Conner Hnatiuk | 4h | 6h | It took a lot longer than I expected _BUT_ I did do it over a couple days and different sessions so it all added up |
+
+### Alex Friesen
+
+| Task | Person Responsible | Estimated Time | Actual Time | Notes |
+|------|--------------------|---------------|------------|---------|
 | [Feature] clinic distance #123 | Alex | 4h | 5h |
 | [Feature] Show closest clinic #125 | Alex | 2h | 3h |
 | Code Review | Alex | 30m | 30m | 
