@@ -392,6 +392,10 @@ Test Lead: Udhav Walia
 | Fixing Color | Marziyeh | 3h  | 4.5h |
 | Code review | Marziyeh | 30 min | 30 min|
 
-| Total Actual Time  for ID5| Total Estimated time  |
+
+| Total Actual Time | 10 hours 30 minutes  |
+|-------------------|-----|
+
+| Total Actual Time  for ID5| Total Estimated time for ID5  |
 |-------------------|-----|
 | 65.25h  | 78h |
