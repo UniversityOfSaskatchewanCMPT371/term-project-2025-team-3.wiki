@@ -124,8 +124,14 @@ Test Lead: Udhav Walia
 |Created vaccineDataController.test.ts as a part of integration testing| Udhav Walia | 1.30 h | 1.30h|
 |Updated the test matrix | Udhav Walia| 15 mins| 15 mins| 
 
-
-
+| Name | Total Actual Time |
+|------|-------------------|
+| Alex Friesen | 24.25h |
+| Marziyeh Hassani Sangani | 6h |
+| Conner Hnatiuk | 19.5 |
+| Trushank | 9h |
+| Nan Shan | 6h |
+| Udhav Walia | 5.25h |
 
 # Deliverable 3
 
@@ -185,6 +191,15 @@ Test Lead: Udhav Walia
 |Knowledge Sharing | Marizyeh | 1h | 1h |
 |unit testing for search Vaccine | Marizyeh | 30 min | 3h |
 
+| Name | Total Actual Time |
+|------|-------------------|
+| Alex Friesen | 13h |
+| Marziyeh Hassani Sangani | 4h |
+| Conner Hnatiuk | 25.5 |
+| Trushank | 6.5h |
+| Nan Shan | 5.25h |
+| Udhav Walia | 4.75h |
+
 # Deliverable 4
 Risk Manager/Developer: Alex Friesen **total est time: 12h 30m, total time: 11h 45m**  
 1. [Feature] Display Clinic Page #78 est time: 4h, time 5h
@@ -236,6 +251,15 @@ Test Lead: Udhav Walia
 | Organizing Documents | Trushank | 2h | 3.5h |
 | Team Organization | Trushank | 1hr | 1 hr |
 | Meetings | Trushank | 2hr | 2 hr|
+
+| Name | Total Actual Time |
+|------|-------------------|
+| Alex Friesen | 11.75h |
+| Marziyeh Hassani Sangani | 11h |
+| Conner Hnatiuk | 24h |
+| Trushank | 6.5h |
+| Nan Shan | 4h |
+| Udhav Walia | 3.75h |
 
 
 # Deliverable 5: Activity Report
