@@ -264,6 +264,10 @@ Test Lead: Udhav Walia
 
 ### Developers/Testers
 
+| Person Responsible | Estimated Time | Actual Time |
+|--------------------|---------------|------------|
+| Marziyeh | 11 hours | 7 hours 30 minutes  |
+
 
 ## Personal Activity 
 
