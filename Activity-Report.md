@@ -360,7 +360,7 @@ Test Lead: Udhav Walia
 |------|--------------------|---------------|------------|---------|
 | Manual testing for android  device| Nan Shan | 2hr | 3hr |
 | Manual testing for IOS device | Nan Shan | 2hr | 2hr |
-| fixing failed test | Nan Shan | 10hr | 3hr | Plan to fix all failed test, but only have time fix few |
+| fixing failed test | Nan Shan | 6hr | 3hr | Plan to fix all failed test, but only have time fix few |
 | testing plan | Nan Shan | 30mins | 30mins|
 | Code Inspections | Nan Shan| 30mins | 30mins|
 | pair testing with Udhav | Nan Shan | 45min | 45min|
