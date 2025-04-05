@@ -297,7 +297,7 @@ Test Lead: Udhav Walia
 
 | Person Responsible | Estimated Time | Actual Time |
 |--------------------|---------------|------------|
-| Nan Shan | 12 hours 45 minutes | 9 hours 45 minutes  |
+| Nan Shan | 11 hours 45 minutes | 9 hours 45 minutes  |
 
 
 ## Personal Activity 
