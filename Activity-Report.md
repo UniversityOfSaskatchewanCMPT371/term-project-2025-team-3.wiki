@@ -291,4 +291,14 @@ Test Lead: Udhav Walia
 | [Feature] Show closest clinic #125 | Alex | 2h | 3h |
 | Code Review | Alex | 30m | 30m | 
 
+### Trushank Lakdawala 
+
+| Task | Person Responsible | Estimated Time | Actual Time | Notes |
+|------|--------------------|---------------|------------|---------|
+| Documents Writing | Trushank | 7.30h  | 5h |
+| Team Meetings | Trushank | 2.5h | 3h |
+| Code Inspections | Trushank | 30m | 30m |
+| Pull Request Reviews | Trushank | 30m | 30m |
+| Team Organization | Trushank | 1.5hr | 1hr |
+| Hand-in Process | Trushank | 1hr | 1hr |
 
