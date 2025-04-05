@@ -131,7 +131,7 @@ Test Lead: Udhav Walia
 | Conner Hnatiuk | 19.5 |
 | Trushank | 9h |
 | Nan Shan | 6h |
-| Udhav Walia | 9.25h |
+| Udhav Walia | 6h |
 
 # Deliverable 3
 
