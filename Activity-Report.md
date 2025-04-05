@@ -266,7 +266,7 @@ Test Lead: Udhav Walia
 
 | Person Responsible | Estimated Time | Actual Time |
 |--------------------|---------------|------------|
-| Marziyeh | 11 hours | 7 hours 30 minutes  |
+| Marziyeh | 7 hours 30 minutes | 10 hours 30 minutes  |
 
 
 ## Personal Activity 
