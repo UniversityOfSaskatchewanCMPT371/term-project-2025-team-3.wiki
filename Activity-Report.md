@@ -374,11 +374,11 @@ Test Lead: Udhav Walia
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
 |Manual system Test|Udhav Walia|1hr| 1hr 25 min| Ensured the proper working of the system manually across different devices|
-|Fixing the vaccine-info.test.tsx file| Udhav Walia| 1 hr| 2hr | Fixed the test file (totally changed the file) to ensure it works with the database|
+|Fixing the vaccine-info.test.tsx file| Udhav Walia| 1 hr| 2hr 40 mins | Fixed the test file (totally changed the file) to ensure it works with the database|
 |Fixing the index.text.tsx file | Udhav Walia| 1.30hr | 3hr| fixed the test suite to run with jest but the test cases still show some errors|
-|Tried fixing the vaccine-info.test.tsx file| Udhav Walia| 1hr| 2hr| Had to change all the file according to the new implementation but some test cases still fail as the feature is not implemented|
+|Tried fixing the vaccine-info.test.tsx file| Udhav Walia| 1hr| 2hr 30 mins| Had to change all the file according to the new implementation but some test cases still fail as the feature is not implemented|
 
-| Total Actual Time | 8 hr 25 min |
+| Total Actual Time | 9 hr 35 min |
 |-------------------|-----|
 ### Marizyeh 
 
