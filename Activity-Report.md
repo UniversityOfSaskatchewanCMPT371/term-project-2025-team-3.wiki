@@ -244,6 +244,10 @@ Test Lead: Udhav Walia
 
 ### Project Manager 
 
+| Person Responsible | Estimated Time | Actual Time |
+|--------------------|---------------|------------|
+| Trushank Lakdawala | 13 hours 30 minutes |  11 hours 30 minutes  |
+
 ### Risk Manager (Part-time)
 
 | Person Responsible | Estimated Time | Actual Time |
