@@ -246,7 +246,7 @@ Test Lead: Udhav Walia
 
 | Person Responsible | Estimated Time | Actual Time |
 |--------------------|---------------|------------|
-| Trushank Lakdawala | 13 hours 30 minutes |  11 hours 30 minutes  |
+| Trushank Lakdawala | 11 hours 30 minutes |  13 hours 30 minutes  |
 
 ### Risk Manager (Part-time)
 
@@ -311,15 +311,15 @@ Test Lead: Udhav Walia
 
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
-| Documents Writing | Trushank | 7.30h  | 5h |
-| Team Meetings | Trushank | 2.5h | 3h |
+| Documents Writing | Trushank | 5h  | 7.30h |
+| Team Meetings | Trushank | 3h | 2.5h |
 | Code Inspections | Trushank | 30m | 30m |
 | Pull Request Reviews | Trushank | 30m | 30m |
-| Team Organization | Trushank | 1.5hr | 1hr |
+| Team Organization | Trushank | 1hr | 1.5hr |
 | Hand-in Process | Trushank | 1hr | 1hr |
 
 
-| Total Actual Time | 11h |
+| Total Actual Time | 13.5h |
 |-------------------|-----|
 
 ### Nan Shan
