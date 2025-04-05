@@ -286,11 +286,15 @@ Test Lead: Udhav Walia
 
 ### Test Lead
 
+| Person Responsible | Estimated Time | Actual Time |
+|--------------------|---------------|------------|
+| Udhav Walia | 7 hours 30 minutes | 9 hours 35 minutes  |
+
 ### Developers/Testers
 
 | Person Responsible | Estimated Time | Actual Time |
 |--------------------|---------------|------------|
-| Marziyeh | 7 hours 30 minutes | 10 hours 30 minutes  |
+| Marziyeh | 5 hours 30 minutes | 10 hours 30 minutes  |
 
 
 ### Developers/Testers
@@ -388,5 +392,6 @@ Test Lead: Udhav Walia
 | Fixing Color | Marziyeh | 3h  | 4.5h |
 | Code review | Marziyeh | 30 min | 30 min|
 
-| Total Actual Time |  |
+| Total Actual Time  for ID5| Total Estimated time  |
 |-------------------|-----|
+| 65.25h  | 78h |
