@@ -131,7 +131,7 @@ Test Lead: Udhav Walia
 | Conner Hnatiuk | 19.5 |
 | Trushank | 9h |
 | Nan Shan | 6h |
-| Udhav Walia | 5.25h |
+| Udhav Walia | 9.25h |
 
 # Deliverable 3
 
@@ -185,7 +185,7 @@ Test Lead: Udhav Walia
 | stress test | Nan Shan | 1h | 2H | 
 | writing test plan | Nan Shan | 30min | 30min |
 | testing knowledge sharing with udhav | Nan Shan | 45min | 45min |
-| testing planning/knowledge sharing about stress tests and system tests with nan | Udhav Walia | 45 mins | 45 mins|
+| testing planning/knowledge sharing about stress tests and system tests with nan | Udhav Walia | 45 mins | 1 hr 30 mins|
 | Integration Testing for clinic-info.tsx and other file | Udhav Walia | 3h | 3h|
 |System Testing | Udhav Walia | 1h | 1h|
 |Knowledge Sharing | Marizyeh | 1h | 1h |
@@ -198,7 +198,7 @@ Test Lead: Udhav Walia
 | Conner Hnatiuk | 25.5 |
 | Trushank | 6.5h |
 | Nan Shan | 5.25h |
-| Udhav Walia | 4.75h |
+| Udhav Walia | 6.15h |
 
 # Deliverable 4
 Risk Manager/Developer: Alex Friesen **total est time: 12h 30m, total time: 11h 45m**  
@@ -247,7 +247,7 @@ Test Lead: Udhav Walia
 | Created ui tests for search vaccine bar and vaccine pdf display | Udhav Walia | 30 m | 30min | 
 |Updated the whole system test based on the working of system | Udhav Walia | 30m | 45 min| 
 |Discussion with nan regarding updating the old test files | Udhav Walia | 30m | 30 m|
-|Worked on the old test files to see why the tests fail | Udhav Walia | 1h | 2h |  
+|Worked on the old test files to see why the tests fail | Udhav Walia | 1h | 2.5h |  
 | Organizing Documents | Trushank | 2h | 3.5h |
 | Team Organization | Trushank | 1hr | 1 hr |
 | Meetings | Trushank | 2hr | 2 hr|
@@ -259,7 +259,7 @@ Test Lead: Udhav Walia
 | Conner Hnatiuk | 24h |
 | Trushank | 6.5h |
 | Nan Shan | 4h |
-| Udhav Walia | 3.75h |
+| Udhav Walia | 5.25h |
 
 
 # Deliverable 5: Activity Report
@@ -357,9 +357,12 @@ Test Lead: Udhav Walia
 ### Udhav Walia
 
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
-|------|--------------------|---------------|------------|---------|
+|Manual system Test|Udhav Walia|1hr| 1hr 25 min| Ensured the proper working of the system manually across different devices|
+|Fixing the vaccine-info.test.tsx file| Udhav Walia| 1 hr| 2hr | Fixed the test file (totally changed the file) to ensure it works with the database|
+|Fixing the index.text.tsx file | Udhav Walia| 1.30hr | 3hr| fixed the test suite to run with jest but the test cases still show some errors|
+|Tried fixing the vaccine-info.test.tsx file| Udhav Walia| 1hr| 2hr| Had to change all the file according to the new implementation but some test cases still fail as the feature is not implemented|
 
-| Total Actual Time |  |
+| Total Actual Time | 8 hr 25 min |
 |-------------------|-----|
 ### Marizyeh 
 
