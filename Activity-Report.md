@@ -286,6 +286,11 @@ Test Lead: Udhav Walia
 | Hot-Fixes | Conner Hnatiuk | 30m | 45m |
 | Code Review | Conner Hnatiuk | 30m | 30m |
 | Wrote unit tests for WelcomeFactController and WelcomeFactService | Conner Hnatiuk | 4h | 6h | It took a lot longer than I expected _BUT_ I did do it over a couple days and different sessions so it all added up |
+| Fixed the vaccine search issue as well as other small bugs | Conner Hnatiuk | 1h | 1.5h |
+| Final merge resolutions and team assistance | Conner Hnatiuk | 2h | 2h |
+
+| Total Actual Time | 26.25h |
+|-------------------|-----|
 
 ### Alex Friesen
 
@@ -294,6 +299,9 @@ Test Lead: Udhav Walia
 | [Feature] clinic distance #123 | Alex | 4h | 5h |
 | [Feature] Show closest clinic #125 | Alex | 2h | 3h |
 | Code Review | Alex | 30m | 30m | 
+
+| Total Actual Time |  |
+|-------------------|-----|
 
 ### Trushank Lakdawala 
 
@@ -306,17 +314,29 @@ Test Lead: Udhav Walia
 | Team Organization | Trushank | 1.5hr | 1hr |
 | Hand-in Process | Trushank | 1hr | 1hr |
 
+
+| Total Actual Time |  |
+|-------------------|-----|
+
 ### Nan Shan
  
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
+
+| Total Actual Time |  |
+|-------------------|-----|
 
 ### Udhav Walia
 
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
 
+| Total Actual Time |  |
+|-------------------|-----|
 ### Marizyeh 
 
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
+
+| Total Actual Time |  |
+|-------------------|-----|
