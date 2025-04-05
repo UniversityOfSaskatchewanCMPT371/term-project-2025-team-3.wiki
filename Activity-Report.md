@@ -238,7 +238,22 @@ Test Lead: Udhav Walia
 | Meetings | Trushank | 2hr | 2 hr|
 
 
-# Deliverable 5
+# Deliverable 5: Activity Report
+
+## Summary 
+
+### Project Manager 
+
+### Risk Manager (Part-time)
+
+### Dev Lead 
+
+### Test Lead
+
+### Developers/Testers
+
+
+
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
 | Meeting with Stakeholder to get json files hosted | Conner Hnatiuk | 30m | 1.5h |
