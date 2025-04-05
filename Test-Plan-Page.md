@@ -196,41 +196,41 @@ Tools For Testing - Jest (typescript files) for the testing of the functions.
 
 **Testing Objective**:
 
-  -Verifying system functionality and usability manually.
+  - Verifying system functionality and usability manually.
 
-  -Ensuring proper display and navigation across different screen sizes and resolutions on Android and iOS.
+  - Ensuring proper display and navigation across different screen sizes and resolutions on Android and iOS.
 
-  -Testing and fixing failed tests identified in previous deliverables.
+  - Testing and fixing failed tests identified in previous deliverables.
 
 **Testing Strategy**:
 
    Manual Functional Testing:
 
-   -UI Testing: Performing manual check of all UI elements, ensuring proper functionality (e.g., navigation, map for clinic data, vaccine information display, buttons, etc.).
+   - UI Testing: Performing manual check of all UI elements, ensuring proper functionality (e.g., navigation, map for clinic data, vaccine information display, buttons, etc.).
 
-   -Manual System Testing: Testing interactions between backend components and the frontend.
+   - Manual System Testing: Testing interactions between backend components and the frontend.
 
    Compatibility Testing:
 
-   -Testing UI and functionality across different screen sizes and resolutions (small, medium, large) for Android and iOS devices.
+   - Testing UI and functionality across different screen sizes and resolutions (small, medium, large) for Android and iOS devices.
 
-   -Verifying proper scaling, responsiveness, and adaptability of UI elements on various devices.
+   - Verifying proper scaling, responsiveness, and adaptability of UI elements on various devices.
 
 Error Handling Testing:
 
-   -Checking consistency and accuracy of error codes returned by both frontend and backend.
+   - Checking consistency and accuracy of error codes returned by both frontend and backend.
 
-   -Ensuring correct error logs and handling scenarios manually across the application.
+   - Ensuring correct error logs and handling scenarios manually across the application.
 
    Integration Testing:
 
-   -Performing manual system testing to ensure proper integration between frontend and backend components.
+   - Performing manual system testing to ensure proper integration between frontend and backend components.
 
    Fixing Failed Tests:
 
-   -Addressing and resolving issues identified in previous deliverables.
+   - Addressing and resolving issues identified in previous deliverables.
 
-   -Verifying and re-executing failed tests to ensure functionality.
+   - Verifying and re-executing failed tests to ensure functionality.
 
 **Test Matrix**:
    - Test Cases: Detailed test cases and scripts for UI elements and backend functions, defining inputs, actions, and expected results.
