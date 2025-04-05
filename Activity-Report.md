@@ -306,3 +306,17 @@ Test Lead: Udhav Walia
 | Team Organization | Trushank | 1.5hr | 1hr |
 | Hand-in Process | Trushank | 1hr | 1hr |
 
+### Nan Shan
+ 
+| Task | Person Responsible | Estimated Time | Actual Time | Notes |
+|------|--------------------|---------------|------------|---------|
+
+### Udhav Walia
+
+| Task | Person Responsible | Estimated Time | Actual Time | Notes |
+|------|--------------------|---------------|------------|---------|
+
+### Marizyeh 
+
+| Task | Person Responsible | Estimated Time | Actual Time | Notes |
+|------|--------------------|---------------|------------|---------|
