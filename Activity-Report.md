@@ -293,6 +293,13 @@ Test Lead: Udhav Walia
 | Marziyeh | 7 hours 30 minutes | 10 hours 30 minutes  |
 
 
+### Developers/Testers
+
+| Person Responsible | Estimated Time | Actual Time |
+|--------------------|---------------|------------|
+| Nan Shan | 12 hours 45 minutes | 9 hours 45 minutes  |
+
+
 ## Personal Activity 
 
 ### Conner Hnatiuk
