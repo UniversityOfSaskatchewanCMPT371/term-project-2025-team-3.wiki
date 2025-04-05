@@ -372,6 +372,7 @@ Test Lead: Udhav Walia
 ### Udhav Walia
 
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
+|------|--------------------|---------------|------------|---------|
 |Manual system Test|Udhav Walia|1hr| 1hr 25 min| Ensured the proper working of the system manually across different devices|
 |Fixing the vaccine-info.test.tsx file| Udhav Walia| 1 hr| 2hr | Fixed the test file (totally changed the file) to ensure it works with the database|
 |Fixing the index.text.tsx file | Udhav Walia| 1.30hr | 3hr| fixed the test suite to run with jest but the test cases still show some errors|
