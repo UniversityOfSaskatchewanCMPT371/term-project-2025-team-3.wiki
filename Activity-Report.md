@@ -61,10 +61,10 @@ Developer/Tester: Nan Shan
  
 Test Lead: Udhav Walia
 
-1. Setup the testing with jest. - had to add jest dependency in the package.json and install jest packages for it to work. 30 mins.
+1. Setup the testing with jest. - had to add jest dependency in the package.json and install jest packages for it to work. 1hr 30 mins.
 
 2. Implemented testing for the deliverable 1: 
-   - First tested the system manually to ensure everything works without any error (15 mins).
+   - First tested the system manually to ensure everything works without any error (25 mins).
    - Tested react native components and created test file for vaccine-info.tsx file to test the search bar and remove and add functions for the vaccine list as well as created a testing doc explaining the testing for deliverable_1. (45 mins).
 
 3. Test plan discussions with tester (nan) : 1 hour
