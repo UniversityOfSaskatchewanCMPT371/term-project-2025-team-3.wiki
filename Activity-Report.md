@@ -337,6 +337,9 @@ Test Lead: Udhav Walia
 
 | Task | Person Responsible | Estimated Time | Actual Time | Notes |
 |------|--------------------|---------------|------------|---------|
+| Logo and header | Marziyeh | 4h  | 6h |
+| Fixing Color | Marziyeh | 3h  | 4.5h |
+| Code review | Marziyeh | 30 min | 30 min|
 
 | Total Actual Time |  |
 |-------------------|-----|
