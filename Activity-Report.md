@@ -247,7 +247,7 @@ Test Lead: Udhav Walia
 | Created ui tests for search vaccine bar and vaccine pdf display | Udhav Walia | 30 m | 30min | 
 |Updated the whole system test based on the working of system | Udhav Walia | 30m | 45 min| 
 |Discussion with nan regarding updating the old test files | Udhav Walia | 30m | 30 m|
-|Worked on the old test files to see why the tests fail | Udhav Walia | 1h | 2.5h |  
+|Worked on the old test files to see why the tests fail | Udhav Walia | 1h | 3hr 50 min |  
 | Organizing Documents | Trushank | 2h | 3.5h |
 | Team Organization | Trushank | 1hr | 1 hr |
 | Meetings | Trushank | 2hr | 2 hr|
@@ -259,7 +259,7 @@ Test Lead: Udhav Walia
 | Conner Hnatiuk | 24h |
 | Trushank | 6.5h |
 | Nan Shan | 4h |
-| Udhav Walia | 4.15h |
+| Udhav Walia | 5.35h |
 
 
 # Deliverable 5: Activity Report
